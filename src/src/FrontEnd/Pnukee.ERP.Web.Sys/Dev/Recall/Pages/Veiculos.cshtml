@@ -1,0 +1,66 @@
+﻿@page "/recall/{RecallID:int}/veiculos"
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.VeiculosModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="#Recall/Chassis Css" />
+}
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+ }
+
+@section PageFooter{
+}
+
+<div class="card">
+    <div class="card-header d-flex align-items-center py-0">
+        <h6 class="mb-0 py-3">
+            Informações do Recall
+        </h6>
+    </div>
+
+    <div class="card-body">
+        <div class="info-pnl">
+
+            <div class="info-pnl-row row-1">
+                <div class="info-pnl-item">
+                    <span class="d-block fw-semibold">Motivo</span>
+                    <p>@Model.AnaliseDeConvocacao.Recall.Motivo</p>
+                </div>
+                <div class="row-1-col-2">
+                    <div class="info-pnl-item">
+                        <span class="d-block fw-semibold">Código</span>
+                        <p>@Model.AnaliseDeConvocacao.Recall.Codigo</p>
+                    </div>
+                    <div class="info-pnl-item">
+                        <span class="d-block fw-semibold">Emissão</span>
+                        <p>@Model.AnaliseDeConvocacao.Recall.DataCadastro.ToString("d")</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-pnl-row row-2">
+
+                <div class="card card-body">
+                    <h6 class="fw-semibold">Progresso Total</h6>
+                    <p class="mb-3">Relativo à quantidade de convocações concluidas</p>
+                    <webcontrol webcontrol="@Model.ProgressProgresso" />
+                </div>
+                <div class="card card-body">
+                    <h6 class="fw-semibold">Progresso Por Estagio</h6>
+                    <p class="mb-3">Percentual de cada estágio em relação ao total de convocações cadastradas</p>
+
+                    <webcontrol webcontrol="@Model.BadgesResumo" />
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <webcontrol webcontrol="@Model.GridVeiculos" />
+
+</div>
+

@@ -1,0 +1,27 @@
+.c-pedidos{
+	.pedidos-container{
+		td{
+			&.td-actions{
+				width: 105px;
+				padding-left: 0;
+			}
+		}
+
+
+		&:has(tr){
+
+			.container-empty{
+				display: none;
+			}
+
+			.table{
+				display: table;
+			}
+
+		}
+
+		.table{
+			display: none;
+		}
+	}
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "nome": "Recall/Recalls CSS",
+        "outputFileName": "assets/bundles/css/erp.css",
+        "inputFiles": [
+            "/assets/css/icons/fontawesome.css"
+        ]
+    },
+    {
+        "nome": "Recall/Recalls JS",
+        "outputFileName": "assets/bundles/scripts/erp.js",
+        "inputFiles": [
+            "/assets/scripts/SignalR/signalr.js"
+        ]
+    }
+]

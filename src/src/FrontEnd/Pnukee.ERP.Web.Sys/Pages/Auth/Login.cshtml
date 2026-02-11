@@ -1,0 +1,111 @@
+﻿@page
+@model Pnukee.ERP.Web.Sys.Pages.Auth.LoginModel
+@{
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>@Model.ViewData["title"] </title>
+    <link href="@Model.MapAsset("/assets/images/favicon.ico")" rel="shortcut icon" type="image/x-icon" />
+
+    <!--CSS Essenciais-->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,300,100,500,700,900" rel="stylesheet" type="text/css">
+    <bundle name="Essencial CSS" />
+
+    <!--JS Essenciais-->
+    <jsdebugmode Mode="Auto" />
+    <script src="/assets/scripts/virtual/frontconfigs.js"></script>
+    <bundle name="Essencial JS" />
+
+    <!--CSS PAGINA-->
+    <bundle name="Login CSS" />
+
+    <!--JS PAGINA-->
+    <bundle name="Login JS" />
+
+</head>
+
+<body class="custom-scrollbars">
+
+
+    <!-- page content -->
+    <div class="page-content">
+
+        <!-- Main content -->
+        <div class="content-wrapper">
+
+            <!-- Inner content -->
+            <div class="content-inner">
+
+                <!-- Content area -->
+                <div class="content d-flex justify-content-center align-items-center">
+
+                    <!-- Login form -->
+                    <div id="VForm" class="login-form">
+                        <div class="card mb-0">
+                            <div class="card-body">
+                                <div class="text-center mb-2">
+                                    <div class="d-inline-flex align-items-center justify-content-center mb-4 mt-2">
+                                        <img src="@Model.MapAsset("/assets/images/logo.svg")" alt="@Model.APPNome" width="200" />
+                                    </div>
+                                    <span class="d-block text-muted">Entre com suas credenciais abaixo</span>
+                                </div>
+
+                                <div class="mb-2">
+                                    <div class="form-floating form-control-feedback form-control-feedback-start">
+                                        <div class="form-control-feedback-icon">
+                                            <i class="fa fa-user"></i>
+                                        </div>
+                                        <input type="text" class="form-control" id="txtUsername" required placeholder="Informe seu e-mail">
+                                        <label>E-mail</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-2">
+                                    <div class="form-floating form-control-feedback form-control-feedback-start">
+                                        <div class="form-control-feedback-icon">
+                                            <i class="fa-sharp fa-solid fa-key"></i>
+                                        </div>
+                                        <input type="password" class="form-control" id="txtSenha" required placeholder="Informe sua senha">
+                                        <label>Senha</label>
+                                    </div>
+                                </div>
+
+                                <div class="d-grid">
+                                    <button id="BtnLogin" class="btn btn-sm btn-primary js-spin-button ladda-button w-100" type="button" data-style="zoom-in">
+                                        <span class="ladda-label">
+                                            Acessar
+                                        </span>
+                                        <span class="ladda-spinner"></span>
+                                    </button>
+                                </div>
+
+                                <div class="text-center pt-3 d-none">
+                                    <a href="#" class="discreto">Esqueci a senha</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /login form -->
+
+                </div>
+                <!-- /content area -->
+
+
+            </div>
+            <!-- /inner content -->
+
+
+        </div>
+        <!-- /main content -->
+
+    </div>
+    <!-- page content -->
+
+</body>
+
+
+</html>

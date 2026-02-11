@@ -1,0 +1,16 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Clientes.Areas.Clientes.Pages.IndexModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Clientes/Index CSS" />
+    <bundle name="Clientes/Clientes JS" />
+}
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+@section PageFooter{
+    Footer
+}

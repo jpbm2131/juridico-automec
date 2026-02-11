@@ -1,0 +1,43 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Automec.Juridico.Areas.Juridico.Pages.IndexModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts {
+    <!-- CSS Pagina-->
+    <bundle name="Juridico/Processos Css" />
+    <bundle name="Juridico/Processos JS" />
+}
+
+@section PageHeader {
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter {
+}
+<div class="card">
+    <div class="card-header">
+        <div class="row">
+            <div class="col">
+                <h6>
+                    Listagem de Processos
+                </h6>
+            </div>
+            <div class="col text-end">
+                Total de @Model.TotalProcessos<br />
+                <a href="#" id="linkReport"><i class="fa-light fa-print me-2"></i> <span>Gerar Relatório</span></a>
+            </div>
+        </div>
+
+    </div>
+    <webcontrol webcontrol="@Model.GridProcessos" />
+    <div class="card-footer d-none">
+        <div id="Paginador" class="pagination pagination-flat"></div>
+    </div>
+</div>
+<template id="TempTemplate">
+
+
+
+</template>

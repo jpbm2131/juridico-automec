@@ -1,0 +1,43 @@
+.natureza-juridica .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.natureza-juridica .modal-wrap > .card-footer {
+  padding: 0;
+}
+.natureza-juridica .data-wrap {
+  min-height: 400px;
+  display: flex;
+}
+.natureza-juridica .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.natureza-juridica .nj-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.natureza-juridica .nj-empty i {
+  font-size: 3rem;
+}
+.natureza-juridica table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.natureza-juridica table td.td-actions {
+  width: 145px;
+}
+.natureza-juridica table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.natureza-juridica .card-footer table .td-actions {
+  text-align: right;
+}
+.natureza-juridica .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.natureza-juridica .td-natureza:has(input) {
+  padding-right: 0;
+}

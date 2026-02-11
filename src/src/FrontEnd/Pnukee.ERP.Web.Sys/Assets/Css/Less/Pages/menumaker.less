@@ -1,0 +1,42 @@
+.tree-panels{
+	display: flex;
+	.tree-container{
+		flex-basis: 100%;
+		#TreeView{
+			colgroup{
+				.grid-col-link{
+					width: 20%;
+				}
+				.grid-col-icone{
+					width: 12%;
+				}
+				.grid-col-permissoes{
+					width: 30%;
+				}
+				.grid-col-ig{
+					width: 3%;
+				}
+			}
+			td{
+				&:first-child{
+					text-align: left;
+					.fancytree-node{
+						span{
+							margin-top: 0;
+						}
+					}
+				}
+
+			}
+
+
+		}
+		
+	}
+	.form{
+		flex-basis: 50%;
+		display: none;
+	}
+
+
+}

@@ -1,0 +1,16 @@
+﻿@*
+    Layout 3 Colunas com personalização do Body.
+    => Herdada de _LayoutSimple.cshtml
+*@
+@{
+    Layout = "/pages/Shared/_Html.cshtml";
+}
+
+@section scripts{
+    @await RenderSectionAsync("Scripts", required: false)
+}
+    @*Html.Raw(Model.Header)*@
+
+    <header>@await RenderSectionAsync("Header", false)</header>
+    <main>@RenderBody()</main>
+    <footer>@await RenderSectionAsync("Footer", false)</footer>

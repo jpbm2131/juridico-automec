@@ -1,0 +1,47 @@
+.tipos .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.tipos .modal-wrap > .card-footer {
+  padding: 0;
+}
+.tipos .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.tipos .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.tipos .tipos-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.tipos .tipos-empty i {
+  font-size: 3rem;
+}
+.tipos table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.tipos table td.td-actions {
+  width: 145px;
+}
+.tipos table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.tipos .card-footer table .td-actions {
+  text-align: right;
+}
+.tipos .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.tipos .td-tipo:has(input) {
+  padding-right: 0;
+}
+.badge {
+  font-size: 0.65em;
+}

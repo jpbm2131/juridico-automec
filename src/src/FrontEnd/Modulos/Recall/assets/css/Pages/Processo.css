@@ -1,0 +1,18 @@
+.instrucoes-view {
+  height: 500px;
+  overflow: auto;
+}
+.panel-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.panel-container .row {
+  flex-wrap: wrap;
+}
+.snippet-container {
+  display: flex;
+  justify-content: space-around;
+}
+.c-info-snippet .badge {
+  text-transform: uppercase;
+}

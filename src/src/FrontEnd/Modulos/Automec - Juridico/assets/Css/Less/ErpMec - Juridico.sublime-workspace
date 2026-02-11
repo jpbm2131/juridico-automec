@@ -1,0 +1,398 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"repla",
+				"replacement"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"wra",
+				"Word Wrap: Toggle"
+			],
+			[
+				"vie",
+				"View: Toggle Menu"
+			],
+			[
+				"prefe",
+				"Preferences: Settings – Distraction Free"
+			],
+			[
+				"word",
+				"Word Wrap: Toggle"
+			],
+			[
+				"re",
+				"Package Control: Remove Package"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"instal",
+				"Package Control: Install Package"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"removepa",
+				"Package Control: Remove Package"
+			],
+			[
+				"lis",
+				"Package Control: List Packages"
+			],
+			[
+				"brow",
+				"Preferences: Browse Packages"
+			],
+			[
+				"them",
+				"UI: Select Theme"
+			],
+			[
+				"cinsta",
+				"Package Control: Install Package"
+			],
+			[
+				"ins",
+				"Package Control: Install Package"
+			],
+			[
+				"prefere",
+				"Preferences: Settings"
+			],
+			[
+				"ui:",
+				"UI: Select Theme"
+			],
+			[
+				"select theme",
+				"UI: Select Theme"
+			],
+			[
+				"Monokai Pro: select theme",
+				"Monokai Pro: select theme"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 300.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less/Pages"
+	],
+	"file_history":
+	[
+		"/C/SMS/Ini/Configuracao.ini",
+		"/D/00 - Projetos/Fusion Tec/Omni-V2/src/FusionTechnology.OmniChannel.Barramento.API/appsettings.Development.json",
+		"/D/00 - Projetos/Fusion Tec/Ativos Info Consumer/Src/FusionTechnology.OmniChannel.AtivosInfoConsumer/FusionTechnology.OmniChannel.AtivosInfoConsumer/bin/Release/net7.0/appsettings.json",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/Front/GrupoV9.Web/bundleconfigs.json",
+		"/C/Users/Eleison/Desktop/Protocolo Cancelamento G2G.txt",
+		"/?192.168.0.16/Compartilhamento/CHANGE_ONWER.sql",
+		"/C/Users/Eleison/Desktop/Rabbit Export 05-02-24 00-00.json",
+		"/C/Users/Eleison/Desktop/Web.config",
+		"/D/00 - Projetos/Fusion Tec/Omni-V2/src/FusionTechnology.OmniChannel.Web.Front/Web.config",
+		"/D/00 - Projetos/Comercial/GrupoV9/Secrets/Secrets-Front.json",
+		"/D/00 - Projetos/Fusion Tec/Omni-V2/src/FusionTechnology.OmniChannel.Barramento.API/appsettings.json",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less/Pages/Index.less",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/SQLCommands/Comando_SQLCmd.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/Internals/InstrucaoSQL.cs",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/Grupo V9 - BackOffice.sln",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/Grupo V9.sln",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/Theme/gulpfile.js",
+		"/D/00 - Projetos/Comercial/GrupoV9/Secrets/Secrets.json",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/GrupoV9.Auth/CSV/Permissoes.csv",
+		"/D/Logs/SMS Scripts/SMS-Scripts-SCRIPTS-2024012311.log",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/SaverSet.snippet",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/RefIDs.snippet",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/Data Pack-Pnukee - ERP.snippet",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/DPLN.snippet",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/Data Pack-Pnukee - Net.snippet",
+		"/C/Users/Eleison/Documents/Visual Studio 2022/Code Snippets/Visual C#/My Code Snippets/Data Pack List-Pnukee.snippet",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/Secrets/Secrets.json",
+		"/D/00 - Projetos/Comercial/GrupoV9/Src/Theme/global_assets/scss/_config.scss",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/SQLCommands/Debug_SQLCmd.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/SQLCommands/File_SQLCmd.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/SQLCommands/ISQL_SQLCmd.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.SMS.Scripts.Consumer/SQLCommands/SQLCommandBase.cs",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Less2Css/less2css.py",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Less2Css/lesscompiler.py",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less/ErpMec - Juridico.sublime-project",
+		"/C/Users/Eleison/Desktop/Nova pasta/Web.config_svr",
+		"/D/Logs/SMS Scripts/SMS-Scripts-APP-2024012209.log",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/Liberacoes/Liberacoes.js",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/PreSeloEstab/PreSeloMTR.js",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/PreSeloEstab/TabCadastro.js",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/PreSeloEstab/TabOrgCategorias.js",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less - Juridico/ErpMec - Juridico.sublime-project",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less - Juridico/Lista.less",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/PreSeloEstab/PreSeloEstab.js",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/Assets/Scripts/Pages/PreSeloEstab/WorkFlow.js",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Less2Css/README.md",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less - Juridico/Pages/Index.less",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Less2Css/less2css.sublime-settings",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/User/less2css.sublime-settings",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less - Juridico/ErpMec - Juridico",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Modulos/Automec - Juridico/assets/Css/Less - Juridico/Lista.css",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Pnukee.ERP.Web.Sys/Assets/Css/Less/Pnukee-ERP.sublime-project",
+		"/E/Programas/Office 2021/64bits/configuration.xml",
+		"/C/Users/Eleison/AppData/Roaming/OpenVPN Connect/config.json",
+		"/C/Users/Eleison/AppData/Roaming/OpenVPN Connect/profiles/1703971963931.ovpn",
+		"/D/00 - Projetos/Fusion Tec/Omni-V2/Certificados/Senha.txt",
+		"/C/Windows/System32/inetsrv/config/applicationHost.config",
+		"/C/Users/Eleison/Desktop/Ini/Configuracao.ini",
+		"/D/00 - Projetos/Pnukee/Confiometro 1.0.0/src/BackOffice/Pnukee.Confiometro.BackOffice/appsettings.json",
+		"/D/00 - Projetos/Fusion Tec/Fusion.HttpBridge/src/Fusion.SMS.HttpBridge/Fusion.SMS.HttpBridge/HttpBridge.cs",
+		"/D/00 - Projetos/desktop.ini",
+		"/C/Windows/System32/inetsrv/config/administration.config",
+		"/C/Users/Eleison/Desktop/marcas1894.pdf",
+		"/D/00 - Projetos/Fusion Tec/Fusion.HttpBridge/src/Fusion.SMS.HttpBridge/Fusion.SMS.HttpBridge.Win/bin/Debug/net7.0-windows/appsettings.json",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Pnukee.ERP.Web.Sys/bin/Debug/Secrets/Secrets.json",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/Backend/Pnukee.ERP.API.Publica/bin/Debug/Secrets/Secrets.json",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/Backend/Modulos/ErpMec.Juridico/Pnukee.ERP.ErpMec.Juridico/Aplicacao/JuridicoAPP.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.HttpBridge/src/Fusion.SMS.HttpBridge/Fusion.SMS.HttpBridge.Win/Notificador/SemaforoInfo.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.HttpBridge/src/Fusion.SMS.HttpBridge/Fusion.SMS.HttpBridge.Win/Configs/TelegramConfigs.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.HttpBridge/src/Fusion.SMS.HttpBridge/Fusion.SMS.HttpBridge.Win/Notificador/TelegramNotificador.cs",
+		"/D/00 - Projetos/Fusion Tec/Fusion.Scripts/src/Fusion.Scripts.sln",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/Helpers/IISPoolHelper.deps.json",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/Helpers/IISPoolHelper.runtimeconfig.json",
+		"/D/Logs/SMS Scripts/SMS-Scripts-2024010919_001.log",
+		"/E/Temp/Scripts/FTP/SCRIPTS_16F98B35-6602-424B-937C-C3FE6F398ACB.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_0442F2E8-F733-48AB-A07D-065D247E0ABE.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_AEABF57C-2B8B-4D5E-AEA5-D2176C2BF539.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_FA5741BD-B9B4-49CD-994B-5832C3CCA27E.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_C9414F08-CA7A-4B3A-91C0-A1BF51607978.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_2BC4F355-9A85-4E2F-8CBA-C7F23BE707B7.sql",
+		"/E/Temp/Scripts/FTP/SCRIPTS_16B0DE4B-718F-45BB-A596-4CF788F81156.sql",
+		"/D/Logs/HttpBridgeWin/HttpBridge-2024010413.log",
+		"/C/Program Files/SQL Anywhere 17/Assembly/Core2.1/Sap.Data.SQLAnywhere.Core.v2.1.deps.json",
+		"/E/Temp/Scripts/SCRIPTS_4D6B8A16-0654-4129-9B7E-06A9302CD758.sql",
+		"/C/Users/Eleison/Desktop/config_/pfSense-UDP4-1194-eleison.christiano-config.ovpn",
+		"/?192.168.0.100/Compartilhamento/openvpn-pfSense-UDP4-1194-eleison.christiano-install-2.5.2-I601-amd64/config/pfSense-UDP4-1194-eleison.christiano-config.ovpn",
+		"/?192.168.0.100/Compartilhamento/openvpn-pfSense-UDP4-1194-eleison.christiano-install-2.5.2-I601-amd64/config/pfSense-UDP4-1194-eleison.christiano-tls.key",
+		"/D/00 - Projetos/Pnukee/Pnukee.ERP/src/Pnukee.ERP/FrontEnd/Pnukee.ERP.Web.Sys/Assets/Css/Less/Pages/Report.less",
+		"/C/Users/Eleison/Desktop/teste.less",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/.gitignore",
+		"/C/Users/Eleison/Desktop/teste,less",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/Sound.sublime-settings",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/Sound.sublime-commands",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/README.md",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/package-metadata.json",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/messages.json",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Sound/ss",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/User/Sound.sublime-settings",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Default/Preferences.sublime-settings",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/User/Preferences.sublime-settings",
+		"/C/Users/Eleison/Desktop/settings - how to show the menu bar in sublime text 4 (windows) - Stack Overflow_files/body.less",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/MonokaiFree/MonokaiFree.sublime-color-scheme",
+		"/C/Users/Eleison/Desktop/settings - how to show the menu bar in sublime text 4 (windows) - Stack Overflow.html",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/User/MonokaiFree.sublime-color-scheme",
+		"/C/Users/Eleison/Desktop/wsdfa.txt",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/User/Adaptive.sublime-theme",
+		"/C/Users/Eleison/AppData/Roaming/Sublime Text/Packages/Theme - Default/Adaptive.sublime-theme",
+		"/C/Program Files/Redis 7/redis.conf",
+		"/C/Program Files/Redis 7/README.md",
+		"/C/Users/Eleison/AppData/Local/Google/Chrome/User Data/Default/Bookmarks",
+		"/C/Users/Eleison/Desktop/Novo(a) Documento de Texto.svg",
+		"/C/Program Files/RabbitMQ Server/rabbitmq_server-3.12.10/sbin/rabbitmq-plugins.bat",
+		"/?192.168.0.100/Compartilhamento/Sublime Text.rar"
+	],
+	"find":
+	{
+		"height": 27.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			".",
+			",",
+			"\\)$",
+			"23/01 ",
+			"],",
+			" [0000",
+			" - OK (RUN: ",
+			"\\n",
+			"replacement",
+			"print",
+			"format",
+			"ENUM_STATUS",
+			"Popen",
+			"convertLess2Css",
+			"deny",
+			"serverRuntime",
+			"uploadReadAheadSize",
+			"PWD",
+			"rewrite",
+			"system.webServer",
+			"headers",
+			"HTTP_X_ORIGINAL_HOST"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			",",
+			";",
+			"",
+			"23/01,",
+			",",
+			"\n",
+			"\\n",
+			"# print"
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 39.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "ErpMec - Juridico.sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 319.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

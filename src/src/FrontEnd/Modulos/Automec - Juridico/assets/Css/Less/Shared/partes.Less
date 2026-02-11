@@ -1,0 +1,32 @@
+.c-partes{
+	.partes-container{
+		td{
+			&.td-polo{
+				width: 125px;
+				text-align: center;
+				padding-right: 0;
+			}
+			&.td-actions{
+				width: 105px;
+				padding-left: 0;
+			}
+		}
+
+
+		&:has(tr){
+
+			.container-empty{
+				display: none;
+			}
+
+			.table{
+				display: table;
+			}
+
+		}
+
+		.table{
+			display: none;
+		}
+	}
+}

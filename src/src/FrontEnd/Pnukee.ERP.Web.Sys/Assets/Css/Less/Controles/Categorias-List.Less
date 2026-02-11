@@ -1,0 +1,81 @@
+
+.cat-container{
+
+	position: relative;
+	padding: 5px;
+	display: -webkit-box;
+	display: flex;
+	padding: 7px;
+	background-color: @CAPTION_COLOR;
+	border-bottom-right-radius: @BORDER_RADIUS;
+	border-top-right-radius: @BORDER_RADIUS;
+	margin-left: 1px;
+	list-style: none;
+	list-style-type: none;
+	.dragger{
+		display: none;
+	}
+	.caption{
+		padding-left: 5px;
+		flex: 1;
+		padding-right: 10px;
+	}
+	.controles{
+		color: #ccc;
+		display: flex;
+		align-items: center;
+	}
+
+	.delete{
+		color: var(--danger);
+	}
+
+	list-style: none;
+}
+
+#s-l-base{
+
+	.tree-sign{
+		display: none;
+	}
+
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	background-color: @FUNDO_COLOR;
+	padding: 0;
+	border: 1px solid @BORDER_COLOR;
+	border-bottom: 1px solid @FUNDO_COLOR;
+	border-right: 1px solid @FUNDO_COLOR;
+
+
+	li{
+		list-style: none;
+		padding: 0;
+		list-style-type: none;
+		padding-left: @RECUO_WIDTH;
+
+		border-radius: @BORDER_RADIUS;
+
+		.cat-container{
+			border-radius: @BORDER_RADIUS;
+			background-color: @BORDER_COLOR;
+			border: 1px solid @BORDER_COLOR;
+			padding: 0;
+			.dragger{
+				display: block;
+				width: @RECUO_WIDTH;
+				display: flex;
+				align-content: center;
+				justify-content: center;
+				flex-direction: column;
+			}
+			.caption{
+				background-color: @CAPTION_COLOR;
+				padding: 5px;
+			}
+		}
+
+	}
+
+}

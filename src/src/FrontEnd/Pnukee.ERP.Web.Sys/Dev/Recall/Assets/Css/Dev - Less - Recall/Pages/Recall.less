@@ -1,0 +1,122 @@
+@import "..\\shared\\tipos";
+
+.badge{
+	font-size: 0.65em;
+}
+.content{
+	&>.card{
+		min-height: 100%;
+	}
+}
+//# LISTA
+#TabEnvioLista{
+	.tbl-estatisticas{
+
+		.bloco-comparacao-wrap{
+			&>div{
+				margin-right: var(--spacer-2);
+				padding-right: var(--spacer-2);
+
+				border-right: 1px solid var(--border-color);
+				&:first-child{
+					min-width: 120px;
+				}
+				&:last-child{
+					border-right: none;
+				}
+			}
+		}
+
+		span{
+			display: block;
+			text-align: right;
+			&.span-perc{
+				font-style: italic;
+				font-size: .625rem;
+			}
+		}
+	}
+	.grid-progress{
+		width: 250px;
+		.progress{
+			--progress-bg: var(--gray-400);
+			height: 0.625rem;
+
+		}
+		.bg-success{
+			background-color: #05f105 !important;
+		}
+	}
+	.td-cidade-detail{
+		.bloco-comparacao-wrap{
+			&>div{
+				&:first-child{
+					flex:1;
+					span{
+						text-align: center !important;
+						&:first-child{
+							font-style: italic;
+							font-size: .75em;
+							&:after{
+								content: " Recalls Confirmados";
+
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	.div-options{
+		display: flex;
+		justify-content: flex-end;
+		border-bottom: 1px solid var(--border-color);
+		padding: var(--spacer-2);
+		.col-form-label{
+			white-space: nowrap;
+		}
+
+	}
+	.tbl-stats-cidades{
+		span{
+			&.span-perc{
+				display: none;
+			}
+		}
+		&.detalhado{
+			span{
+				&.span-perc{
+					display: block;
+				}
+			}
+		}
+		td{
+			&:last-child{
+
+				.ladda-button{
+					.ladda-spinner{
+						text-align: center;
+						.lds-ring{
+							text-align: center;
+							width: 26px;
+							height: 26px;
+							div{
+								margin: 2px;
+							}
+						}
+					}
+				}
+
+				padding: 0;
+				text-align: right;
+
+				.badge{
+					display: inline;
+					margin-right: 10px;
+				}
+			}
+
+
+		}
+	}
+}

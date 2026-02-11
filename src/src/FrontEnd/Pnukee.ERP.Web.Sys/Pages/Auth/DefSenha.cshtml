@@ -1,0 +1,95 @@
+﻿@page
+@model Pnukee.ERP.Web.Sys.Pages.Auth.DefSenhaModel
+@{
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>@Model.ViewData["title"] </title>
+    <link href="@Model.MapAsset("/assets/images/favicon.ico")" rel="shortcut icon" type="image/x-icon" />
+
+    <!--CSS Essenciais-->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,300,100,500,700,900" rel="stylesheet" type="text/css">
+    <bundle name="Essencial CSS" />
+
+    <!--JS Essenciais-->
+    <jsdebugmode Mode="Auto" />
+    <script>
+        window.homepage = '@Model.HomePage';
+    </script>
+    <script src="/assets/scripts/virtual/frontconfigs.js">
+    </script>
+    <bundle name="Essencial JS" />
+    <bundle name="Login CSS" />
+    <bundle name="DefSenha JS" />
+
+
+    @section scripts{
+
+    }
+
+</head>
+
+<body class="custom-scrollbars">
+
+    <div class="page-content">
+
+        <!-- Main content -->
+        <div class="content-wrapper">
+
+            <!-- Content area -->
+            <div class="content d-flex justify-content-center align-items-center">
+
+                <!-- ContentArea -->
+                <div class="login-form" id="VForm">
+                    <div class="card mb-0">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="far fa-key fa-4x text-muted mb-3 mt-1"></i>
+                                <h5 class="mb-0">Defina sua Senha</h5>
+                                <span class="d-block text-muted">É necessário redefinir sua senha para continuar o acesso à plataforma.</span>
+                            </div>
+
+                            <div class="form-control-feedback form-control-feedback-start mb-3">
+                                <input type="password" id="txtSenha" required class="form-control" data-validator="senha" data-validador-requerido-msg="Informe sua senha" placeholder="Informe sua senha">
+                                <div class="form-control-feedback-icon">
+                                    <i class="fa fa-lock-alt text-muted"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-control-feedback form-control-feedback-start mb-3">
+                                <input type="password" id="txtSenhaConf" data-validator="ConfirmaSenha" data-validator-senha-control="txtSenha" required class="form-control" placeholder="Confirme a senha">
+                                <div class="form-control-feedback-icon">
+                                    <i class="fas fa-lock-alt text-muted"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+
+                                <button class="btn btn-small btn-sm btn-primary js-spin-button w-100" type="button" id="BtnAcao" data-style="zoom-in">
+                                    <span class="ladda-label">Redefinir Senha <i class="far fa-arrow-alt-circle-right mx-2"></i></span>
+                                    <span class="ladda-spinner"></span>
+                                </button>
+
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- /ContentArea -->
+
+            </div>
+            <!-- /content area -->
+
+        </div>
+        <!-- /main content -->
+    </div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+.c-pedidos .pedidos-container td.td-actions {
+  width: 105px;
+  padding-left: 0;
+}
+.c-pedidos .pedidos-container:has(tr) .container-empty {
+  display: none;
+}
+.c-pedidos .pedidos-container:has(tr) .table {
+  display: table;
+}
+.c-pedidos .pedidos-container .table {
+  display: none;
+}

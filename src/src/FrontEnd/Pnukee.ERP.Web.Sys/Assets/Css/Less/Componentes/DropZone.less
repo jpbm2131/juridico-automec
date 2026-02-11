@@ -1,0 +1,72 @@
+.dropzone{
+
+	.dz-image-preview{
+		width: 100%;
+		border-bottom: 2px solid var(--border-color);
+		position: relative;
+	}
+	.dz-btn-add{
+		display: none;
+	}
+
+	&:has(.file-row){
+
+		flex-direction: column-reverse;
+		justify-content: flex-end;
+		align-items: center;
+
+		.dz-btn-add{
+			display: block;
+			margin: var(--spacer) auto;
+		}
+	}
+
+	.file-row{
+		flex-basis: 100%;
+		width: 100%;
+		padding: 0 var(--spacer);
+		margin: 0;
+		height: 60px;
+		display: flex;
+		align-items: center;
+		//border-bottom: 1px solid var(--border-color);
+		padding-bottom: var(--spacer-2);
+		margin-top: var(--spacer-2);
+		img{
+			width: 28px;
+		}
+	}
+	.progresso-upload{
+		height: 2px;
+		background-color: red;
+		width: 0;
+		position: absolute;
+		bottom: -2px;
+	}
+
+	&.dz-disabled{
+		pointer-events: none;
+		cursor: not-allowed;
+		border-color: rgba(0, 0, 0, 0.08);
+		border-style: solid;
+		&>div{
+			pointer-events: none;
+			cursor: not-allowed;
+		}
+
+		.dz-message{
+			opacity: .2;
+		}
+	}
+}
+.dz-table{
+	.empty-grid-wrap{
+		font-size: 0.85rem;
+	}
+	td{
+		&:last-child{
+			white-space: nowrap;
+			width: 150px;
+		}
+	}
+}

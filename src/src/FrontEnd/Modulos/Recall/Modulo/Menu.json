@@ -1,0 +1,80 @@
+[
+    {
+        "caption": "Operacional",
+        "icone": null,
+        "inicioDeGrupo": false,
+        "link": "",
+        "permissoes": null,
+        "id": "7ff1b633-6b66-4bfe-a461-34d3c6ea6b57",
+        "subMenus": [
+            {
+                "caption": "Recall",
+                "icone": "fa-light fa-car-burst",
+                "inicioDeGrupo": false,
+                "link": "",
+                "permissoes": "",
+                "id": "bb660eb1-4cbf-4ff9-b9c7-fb4bb1514e50",
+                "subMenus": [
+                    {
+                        "caption": "Recalls",
+                        "icone": "fa-light fa-car-wrench",
+                        "inicioDeGrupo": false,
+                        "link": "/recall/recalls",
+                        "permissoes": "recall-listar-recalls",
+                        "id": "220761c7-8049-46bd-b71d-a017eaf7023d"
+                    },
+                    {
+                        "caption": "Operacional",
+                        "icone": "fa-light fa-car-on",
+                        "inicioDeGrupo": false,
+                        "link": "/recall/",
+                        "permissoes": "recall-operar",
+                        "id": "46511529-5a55-4bdd-875a-d719dcae365d"
+                    },
+                    {
+                        "caption": "Resultados",
+                        "icone": "fa-light fa-gauge",
+                        "inicioDeGrupo": true,
+                        "link": "",
+                        "permissoes": null,
+                        "id": "f56b27e8-20ca-4336-90f7-6bd650494290",
+                        "subMenus": [
+                            {
+                                "caption": "Dashboard",
+                                "icone": "fa-light fa-chart-line",
+                                "inicioDeGrupo": false,
+                                "link": "/recall/dashboard",
+                                "permissoes": "recall-dashboard",
+                                "id": "4b941439-3f7b-49ce-8220-c848f5ebe795"
+                            },
+                            {
+                                "caption": "Relatórios",
+                                "icone": null,
+                                "inicioDeGrupo": false,
+                                "link": "/recall/reports",
+                                "permissoes": "recall-reports",
+                                "id": "3b3028ed-afa3-4819-9e73-c7fb7d8d5adb"
+                            }
+                        ]
+                    },
+                    {
+                        "caption": "Operadores",
+                        "icone": "fa-light fa-users",
+                        "inicioDeGrupo": true,
+                        "link": "/recall/operadores",
+                        "permissoes": "recall-mgr-operadores",
+                        "id": "59b41d30-7ca7-4493-98c1-084ac2bc3c17"
+                    },
+                    {
+                        "caption": "Controle de Consultas",
+                        "icone": "fa-light fa-radar",
+                        "inicioDeGrupo": false,
+                        "link": "/recall/admin/consultas",
+                        "permissoes": "recall_consultar_billings",
+                        "id": "69b41d30-7ca7-4493-98c1-084ac2bc3c18"
+                    }
+                ]
+            }
+        ]
+    }
+]

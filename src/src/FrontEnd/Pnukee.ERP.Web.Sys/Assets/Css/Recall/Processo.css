@@ -1,0 +1,100 @@
+.instrucoes-view {
+  height: 500px;
+  overflow: auto;
+}
+.panel-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.panel-container .row {
+  flex-wrap: wrap;
+}
+.snippet-container {
+  display: flex;
+  justify-content: space-around;
+}
+.c-info-snippet .badge {
+  text-transform: uppercase;
+}
+.telefone {
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  display: inline-block;
+}
+.telefone span {
+  display: inline-block;
+  padding: 5px 10px;
+}
+.telefone div {
+  display: inline-block;
+  height: 100%;
+  border-left: 1px solid var(--border-color);
+}
+.telefone div i {
+  display: inline-block;
+  padding: 0 5px;
+}
+.instrucoes-view {
+  height: 500px;
+  overflow: auto;
+}
+.panel-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.panel-container .row {
+  flex-wrap: wrap;
+}
+.snippet-container {
+  display: flex;
+  justify-content: space-around;
+}
+.c-info-snippet .badge {
+  text-transform: uppercase;
+}
+.telefone {
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  display: inline-block;
+  margin-right: 10px;
+}
+.telefone span {
+  display: inline-block;
+  padding: 5px 10px;
+}
+.telefone div {
+  display: inline-block;
+  height: 100%;
+  border-left: 1px solid var(--border-color);
+  padding: 0 5px;
+}
+.telefone div i {
+  display: inline-block;
+  padding: 0 5px;
+}
+.telefone div i:hover {
+  color: red;
+  background-color: #ccc;
+}
+.telefone-ok span {
+  text-decoration: line-through;
+}
+.telefone-ok div {
+  display: none;
+}
+.tbl-fones tr td:nth-child(1) {
+  width: 145px;
+}
+.tbl-fones tr td:nth-child(2) {
+  width: 100px;
+}
+.tbl-fones tr td:nth-child(3) {
+  width: 150px;
+}
+.tbl-fones tr td:last-child {
+  width: 24px;
+}
+.tbl-fones tr td:last-child:hover i {
+  color: red;
+  cursor: pointer;
+}

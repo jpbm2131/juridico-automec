@@ -1,0 +1,56 @@
+.btn-mini{
+	padding: 0 5px;
+}
+.tr-filter{
+	th{
+		padding: 5px;
+		input{
+			width: 100%;
+		}
+	}
+}
+.td-proc{
+	&:hover{
+		text-decoration: underline;
+		color: #9900ff;
+		cursor: default;
+	}
+}
+.tbl-main{
+	&>tbody{
+		&>tr{
+			td{
+				cursor: pointer;
+			}
+			&:hover{
+				background-color: var(--gray-300);
+			}
+			
+		}
+	}
+	.detail-row{
+		&>td{
+			padding: 0;
+			border: none;
+			div{
+				display: none;	
+				padding: var(--spacer);
+			}
+		}
+	}
+	.row-selected, .detail-row{
+		&>td{
+
+			pointer-events: none;
+			background-color: var(--gray-200);
+
+			&:first-child{
+				pointer-events: all;
+			}
+		}
+	}
+
+}
+.badge{
+	font-size: 0.70rem;
+}

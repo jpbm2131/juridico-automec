@@ -1,0 +1,97 @@
+
+html{
+	body{
+		.iziToast-wrapper{
+
+			.izi-confirm{
+				padding: 8px 45px 9px 0;
+				background: #fff;
+				border-color: #fff;
+				box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+
+				.confirm-alert{
+
+					margin-top: var(--spacer-2);
+					margin-bottom: 0;
+
+					h6{
+						margin-bottom: var(--spacer-2);
+					}
+
+				    // border: 1px solid var(--warning);
+				    // border-radius: var(--border-radius);
+				    //padding: 15px;
+				    // margin: 15px 0;
+				    // margin-right: 10px;
+				    // background-color: orange
+				    color: var(--gray-800);
+				}
+
+				.iziToast-body {
+					display: flex;
+					flex-direction: column;
+					.iziToast-texts{
+						float: none;
+						.iziToast-title {
+							display: block;
+							margin-bottom: 5px;
+							color: var(--dark);
+							float: none;
+						}
+						.iziToast-message{
+							float: none;
+						}
+					}
+					.iziToast-inputs{
+						float: none;
+					}
+					.iziToast-buttons {
+						float: none;
+						margin: 7px;
+						margin-left: 0;
+						margin-top: 20px;
+						display: flex;
+						justify-content: center;
+
+						button{
+							min-width: 100px;
+							margin-right: 10px;
+							height: 24px;
+							line-height: 1em;
+							color: var(--white);
+							&:hover{
+								opacity: .8;
+							}
+
+							&.btn-danger{
+								background-color: var(--danger);
+							}
+							&.btn-success{
+								background-color: var(--success);
+							}
+							&:last-child{
+								margin-right: 7px;
+							}
+						}
+					}
+					.iziToast-icon{
+						top: 32px;
+						color: #000;
+						font-size: 2.5rem;
+					}
+				}
+			}
+		}
+		.iziToast-rtl .iziToast-body .iziToast-buttons,
+		.iziToast-rtl .iziToast-body .iziToast-inputs,
+		.iziToast-rtl .iziToast-body .iziToast-texts,
+		.iziToast-rtl .iziToast-body .iziToast-title,
+		.iziToast-rtl .iziToast-body .iziToast-message {
+			text-align: right;
+		}
+		.iziToast-rtl .iziToast-body .iziToast-icon {
+			left: auto;
+			right: 0;
+		}
+	}
+}

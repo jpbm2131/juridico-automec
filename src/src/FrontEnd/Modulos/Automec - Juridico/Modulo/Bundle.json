@@ -1,0 +1,103 @@
+[
+    {
+        "nome": "Juridico/AddProcesso Css",
+        "outputFileName": "assets/bundles/css/juridico-addproc.css",
+        "inputFiles": [
+            "~/assets/plugins/spectrum/spectrum.min.css",
+            "~/assets/css/Componentes/tagcolorpicker.css",
+            "~/assets/css/Componentes/dropzone.css",
+            "/assets/css/Pages/AddProc.css"
+        ]
+    },
+    {
+        "nome": "Juridico/AddProcesso JS",
+        "outputFileName": "assets/bundles/scripts/juridico-addproc.js",
+        "inputFiles": [
+            "~/assets/plugins/DropZone/dropzone-min.js",
+            "~/assets/plugins/spectrum/spectrum.min.js",
+            "~/assets/plugins/spectrum/i18n/jquery.spectrum-pt-br.min.js",
+            "~/assets/scripts/Componentes/TagColorPicker.js",
+            "~/assets/scripts/Componentes/FileManager.js",
+            "/assets/Scripts/Templates/Processos.js",
+            "/assets/Scripts/Comps/NaturezaComp.js",
+            "/assets/Scripts/Comps/PedidosComp.js",
+            "/assets/Scripts/Comps/PartesComp.js",
+            "/assets/Scripts/Comps/ProbabilidadeComp.js",
+            "/assets/Scripts/Comps/UnidadesComp.js",
+            "/assets/Scripts/Comps/ResultadoComp.js",
+            "/assets/Scripts/Comps/StatusComp.js",
+            "/assets/Scripts/Comps/TiposComp.js",
+            "/assets/Scripts/pages/addprocesso/addprocesso.js"
+        ]
+    },
+    {
+        "nome": "Juridico/Processo Css",
+        "outputFileName": "assets/bundles/css/juridico-addproc.css",
+        "inputFiles": [
+            "~/assets/plugins/spectrum/spectrum.min.css",
+            "~/assets/css/Componentes/tagcolorpicker.css",
+            "~/assets/css/Componentes/dropzone.css",
+            "/assets/css/Pages/Processo.css"
+        ]
+    },
+    {
+        "nome": "Juridico/Processo JS",
+        "outputFileName": "assets/bundles/scripts/juridico-lista.js",
+        "inputFiles": [
+            "~/assets/plugins/DropZone/dropzone-min.js",
+            "~/assets/scripts/Componentes/FileManager.js",
+            "~/assets/plugins/spectrum/spectrum.min.js",
+            "~/assets/plugins/spectrum/i18n/jquery.spectrum-pt-br.min.js",
+            "~/assets/scripts/Componentes/TagColorPicker.js",
+            "/assets/scripts/Templates/Processos.js",
+            "/assets/scripts/Comps/NaturezaComp.js",
+            "/assets/scripts/Comps/PedidosComp.js",
+            "/assets/scripts/Comps/PartesComp.js",
+            "/assets/scripts/Comps/ProbabilidadeComp.js",
+            "/assets/scripts/Comps/UnidadesComp.js",
+            "/assets/Scripts/Comps/StatusComp.js",
+            "/assets/Scripts/Comps/TiposComp.js",
+            "/assets/scripts/Comps/ResultadoComp.js",
+            "/assets/scripts/Pages/Processo/Audiencia.js",
+            "/assets/scripts/Pages/Processo/Processo.js"
+        ]
+    },
+    {
+        "nome": "Juridico/Processos Css",
+        "outputFileName": "assets/bundles/css/juridico-procs.css",
+        "inputFiles": [
+            "~/assets/css/master/animate.min.css",
+            "/assets/css/Pages/Index.css"
+        ]
+    },
+    {
+        "nome": "Juridico/Processos JS",
+        "outputFileName": "assets/bundles/css/juridico-procs.js",
+        "inputFiles": [
+            "~/assets/plugins/jdatatable/js/datatable.js",
+            "/assets/scripts/templates/index.js",
+            "/assets/scripts/Pages/index/ListaProcs.js"
+        ]
+    },
+    {
+        "nome": "Juridico/Operadores Css",
+        "outputFileName": "assets/bundles/css/juridico-operadores.css",
+        "inputFiles": [
+            "~/assets/css/Componentes/permissoes.css",
+            "/assets/css/pages/operadores.css"
+        ]
+    },
+    {
+        "nome": "Juridico/Operadores JS",
+        "outputFileName": "assets/bundles/scripts/juridico-operadores.js",
+        "inputFiles": [
+
+            "~/assets/scripts/componentes/validadores/UserUnicoValidator.js",
+            "/assets/scripts/Templates/jur-operadores.js",
+            "/assets/scripts/pages/operadores/jur-Perfis.js",
+            "/assets/scripts/pages/operadores/jur-GridOperadores.js",
+            "/assets/scripts/pages/operadores/jur-Lic.js",
+            "/assets/scripts/pages/operadores/jur-operadores.js"
+        ]
+    }
+]

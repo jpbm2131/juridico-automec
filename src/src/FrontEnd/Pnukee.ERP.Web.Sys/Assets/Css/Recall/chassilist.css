@@ -1,0 +1,46 @@
+.row-concluida td {
+  text-decoration: line-through;
+  font-style: italic;
+  color: var(--gray-300);
+}
+.row-concluida td .badge {
+  text-decoration: none;
+  font-style: normal;
+}
+.row-concluida:hover td {
+  text-decoration: none;
+  font-style: normal;
+}
+.info-pnl {
+  display: flex;
+  flex-wrap: wrap;
+}
+.info-pnl .info-pnl-row {
+  display: flex;
+  width: 100%;
+}
+.info-pnl .row-1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.info-pnl .row-1 .row-1-col-2 {
+  display: flex;
+}
+.info-pnl .row-2 > .card {
+  margin: 0 var(--spacer);
+}
+.info-pnl .info-pnl-item {
+  margin: var(--spacer);
+}
+.info-pnl .info-pnl-item > span {
+  display: block;
+}
+.info-pnl .badges-status {
+  display: flex;
+  justify-content: space-between;
+}
+.info-pnl .badges-status .badge-status-wrap > span:first-child {
+  display: inline-block;
+  margin-right: var(--spacer-2);
+}

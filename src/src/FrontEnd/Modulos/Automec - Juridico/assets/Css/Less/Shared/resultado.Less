@@ -1,0 +1,66 @@
+.resultado{
+	
+	.modal-wrap{
+		border: none;
+		box-shadow: none;
+
+		&>.card-footer{
+			padding: 0;
+		}
+	}
+
+	.data-wrap{
+		display: flex;
+		height: 425px;
+		overflow-y: scroll;
+
+		&.centralize{
+			align-items: center;
+			justify-content: center;
+			flex-direction: column;
+		}
+	}
+	.resultado-empty{
+		text-align: center;
+		color: var(--gray-500);
+		i{
+			font-size: 3rem;
+		}
+	}
+	table{
+		td{
+			&.td-cor{
+				width: 60px;
+				padding-right: 0;
+			}
+			&.td-actions{
+				width: 145px;
+				&:not(:has(button)){
+					i{
+						font-size: 1rem;
+						padding: 7px;
+					}
+				}
+			}
+		}
+	}
+
+	.card-footer{
+		table{
+			.td-actions{
+				text-align: right;
+			}
+			td{
+				&:has(.form-control){
+					padding-right: 0;
+				}
+			}
+		}
+	}
+
+	.td-resultado{
+		&:has(input){
+			padding-right: 0;
+		}
+	}
+}

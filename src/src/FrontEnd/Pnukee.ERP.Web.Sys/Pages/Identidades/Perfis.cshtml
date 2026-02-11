@@ -1,0 +1,17 @@
+﻿@page
+@model Pnukee.ERP.Web.Sys.Pages.Identidades.PerfisModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Identidades/Perfis CSS" />
+    <bundle name="Identidades/Perfis JS" />
+}
+@section PageHeader{
+    <WebControlTagHelper webcontrol="@Model.Html.Header"></WebControlTagHelper>
+}
+@section PageFooter{
+    Footer
+}

@@ -1,0 +1,176 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Automec.Juridico.Areas.Juridico.Pages.OperadoresJuridicoModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <webcontrol webcontrol="@Model.PageScript" />
+
+    <bundle name="Juridico/Operadores Css" />
+    <bundle name="Juridico/Operadores JS" />
+
+}
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+<div class="card">
+    <div class="card-header d-sm-flex pt-sm-0 pb-0">
+        <h6 class="align-self-sm-center mb-sm-0">Configurações</h6>
+        <div class="ms-sm-auto">
+            <!-- Tabs -->
+            <ul class="nav nav-tabs nav-tabs-highlight card-header-tabs mb-0" role="tablist" id="MainTabs">
+
+                <li class="nav-item" role="presentation">
+                    <a href="#TabOperadores" class="nav-link active" data-bs-toggle="tab" aria-selected="true" tabindex="-1" role="tab">
+                        <i class="fa-solid fa-users me-2"></i>
+                        Operadores
+                    </a>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <a href="#TabPerfis" class="nav-link" data-bs-toggle="tab" aria-selected="false" tabindex="-1" role="tab" id="AbaPerfis">
+                        <i class="fa-regular fa-fingerprint me-2"></i>
+                        Perfis
+                    </a>
+                </li>
+            </ul>
+            <!-- /Tabs -->
+
+        </div>
+    </div>
+
+    <div class="card-body tab-content">
+        <!-- Tab Operadores -->
+        <div class="tab-pane fade show active" id="TabOperadores" role="tabpanel">
+            <div class="d-flex">
+                <div class="card me-3 card-operadores" id="CardOperadoresSideBar">
+                    <div class="card-header d-flex align-items-center py-0">
+                        <h6 class="mb-0">Operadores do Sistema</h6>
+                    </div>
+                    <div class="py-3 px-2 c-lic js-c-lic">
+                        <p>Licenciamento de operadores</p>
+                        @if (!Model.ErroLicsCalc)
+                        {
+                            <webcontrol webcontrol="@Model.PBLics" />
+                        } else
+                        {
+                            <span class="text-danger text-center">Não foi possível carregar informações de licenciamento de operadores</span>
+                        }
+
+                    </div>
+                    <webcontrol id="GridOperadores" webcontrol="@Model.GridOperadores" />
+                </div>
+
+                <div class="card flex-1" id="vForm">
+                    <div class="card-header d-flex align-items-center">
+                        <h6 class="card-title mb-0">Dados do Operador</h6>
+                        <div class="ms-auto dropdown dropdown-menu-sm">
+                            <div class="text-body dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="ph-list"></i>
+                            </div>
+                            <div class="dropdown-menu dropdown-menu-end" style="">
+                                <div class="dropdown-item js-cmd-item" data-action="adicionar-novo"><i class="fa-solid fa-plus me-2"></i>Adicionar novo</div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-item js-cmd-item disabled" data-action="ver-ultimo-acesso"><i class="fa-solid fa-plug me-2"></i>Ver último acesso</div>
+                                <div class="dropdown-item js-cmd-item disabled" data-action="desconectar"><i class="fa-solid fa-power-off me-2"></i>Desconectar</div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-item js-cmd-item disabled" data-action="reset-pwd"><i class="fa-solid fa-unlock-keyhole me-2"></i>Redefinir acesso</div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-item js-cmd-item disabled" data-action="delete-operador"><i class="fa-solid fa-trash-xmark me-2"></i>Excluir</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <formtextitem form-id="txtNome" required="true" data-bind="nome" col-label-quant="3-2" placeholder="Informe o nome do operador" caption="Nome:"></formtextitem>
+                        <formtextitem form-id="txtEmail" required="true" validator-nome="userunico" data-bind="email" col-label-quant="3-2" placeholder="Informe o email do operador" caption="E-mail:"></formtextitem>
+                        <FormSwitch form-id="chkBloqueado" data-bind="bloqueado" data-bind-type="bool" data-bind-source="checked" col-label-quant="3-2" caption="Bloqueado:"></FormSwitch>
+                    </div>
+                    <table class="table">
+
+                        <tbody>
+                            <tr class="table-light">
+                                <td>
+                                    <div class="d-flex tbl-perm-header">
+                                        <div>
+                                            Permissões Concedidas
+                                        </div>
+                                        <div>
+                                            <select class="js-no-select2 form-select form-select-sm" id="cmbOperadorPermissoesSel" data-bind="perfilAssociado.registroID" data-bind-type="int" data-bind-null="true">
+                                                <option>
+                                                    Sem Perfil Associado
+                                                </option>
+                                                @Html.Raw(Model.PerfisOptions)
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <webcontrol id="GridPermissoesOperador1" webcontrol="@Model.PermissoesWebControl1" />
+                                </td>
+                            </tr>
+                            <tr class="table-light">
+                                <td>
+                                    Permissões Negadas <span class="text-muted fst-italic fs-xs">(As proibições tem prioridade sobre as permissões)</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <webcontrol id="GridPermissoesOperador2" webcontrol="@Model.PermissoesWebControl2" />
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                    <div class="card-footer bg-light d-flex justify-content-between align-items-center">
+                        <button class="btn btn-danger btn-sm d-none" id="BtnCancelar"><i class="fa-solid fa-xmark me-2"></i> Cancelar Cadastro</button>
+                        <div><!--Vazia por conta do flexbox--></div>
+                        <laddabutton cor-class="btn-primary" caption="Salvar Operador" icon-class="fa-solid fa-floppy-disk" tamanho-class="btn-sm" id="btnSalvar"></laddabutton>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Tab Operadores -->
+        <!-- Tab Perfis -->
+        <div class="tab-pane fade" id="TabPerfis" role="tabpanel">
+            <div class="d-flex">
+                <div class="card me-3 card-permissoes">
+                    <div class="card-header d-flex align-items-center py-0">
+                        <h6 class="mb-0">Perfís Cadastrados</h6>
+                        <div class="ms-auto my-auto">
+                            <button type="button" id="BtnAddPerfil" class="btn btn-primary btn-icon" title="Adicionar Novo Perfil">
+                                <i class="ph-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <webcontrol webcontrol="@Model.PerfisGrid" />
+                </div>
+                <div class="card flex-1">
+                    <div class="card-header">
+                        <h6 class="card-title mb-0">Permissões do Perfil</h6>
+                    </div>
+                    <div class="card-body">
+                        <webcontrol id="GridPermissoes" webcontrol="@Model.PermissoesWebControl3" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Tab Perfis -->
+    </div>
+</div>
+<template>
+
+    <div class="row mb-3">
+        <label class="col-xl-3 col-xxl-2 col-form-label" for="txtPerfilNome">Nome:</label>
+        <div class="col">
+            <input class="form-control" id="txtPerfilNome" type="text">
+        </div>
+    </div>
+
+</template>

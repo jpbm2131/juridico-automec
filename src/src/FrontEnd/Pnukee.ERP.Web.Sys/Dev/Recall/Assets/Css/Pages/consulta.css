@@ -1,0 +1,40 @@
+.c-grid-trans td:first-child {
+  width: 150px;
+}
+.c-grid-trans td:last-child {
+  background-color: var(--gray-200);
+  width: 180px;
+}
+.c-grid-trans td.td-valor {
+  width: 180px;
+}
+.c-grid-trans td.td-tipo {
+  width: 30px;
+  text-align: center;
+}
+.c-grid-trans .tr-d .td-tipo {
+  color: var(--danger);
+}
+.c-grid-trans .tr-c:not(:first-child) td {
+  background-color: rgba(0, 0, 255, 0.1);
+}
+.c-grid-trans .tr-c .td-tipo {
+  color: var(--link-color);
+}
+.c-grid-trans .td-saldo {
+  font-weight: 600;
+}
+.c-grid-trans .td-saldo.saldo-n {
+  color: var(--danger);
+}
+.c-grid-trans .td-saldo.saldo-p {
+  color: var(--link-color);
+}
+.c-grid-trans .link-info {
+  text-decoration: none;
+  color: var(--body-color) !important;
+}
+.c-grid-trans .link-info:hover {
+  color: var(--link-color) !important;
+  text-decoration: underline;
+}

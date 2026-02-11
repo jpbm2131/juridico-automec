@@ -1,0 +1,25 @@
+.c-permissoes {
+  margin-bottom: 0;
+}
+.c-permissoes li {
+  list-style: none;
+  display: flex;
+  border-bottom: 1px solid var(--border-color);
+}
+.c-permissoes li .perm-switch {
+  min-width: 300px;
+}
+.c-permissoes li .perm-switch label {
+  font-weight: 600;
+}
+.c-permissoes li .perm-switch:has(input:checked) label {
+  color: var(--warning);
+}
+.c-permissoes li .perm-desc {
+  font-style: italic;
+}
+.c-permissoes li:last-child {
+  border-bottom: none;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}

@@ -1,0 +1,322 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Recall.Areas.Recall.Pages.ProcessoModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="#Recall/Processo Css" />
+    <bundle name="#Recall/Processo JS" />
+}
+
+@section PageHeader{
+    <WebControlTagHelper webcontrol="@Model.Html.Header"></WebControlTagHelper>
+}
+
+@section PageFooter{
+    Footer
+}
+
+
+<div class="card">
+    <div class="card-header d-flex align-items-center">
+        <h6 class="mb-0"><i class="fa-regular fa-circle-info me-2"></i> Instruções da Convocação</h6>
+        <div class="d-inline-flex ms-auto">
+            <a class="text-body" data-card-action="collapse">
+                <i class="ph-caret-down"></i>
+            </a>
+        </div>
+    </div>
+    <div class="collapse">
+        <div class="card-body">
+            <p>Ao entrar em contato proceda da seguinte forma:</p>
+            <div class="border p-4 instrucoes-view">
+                <h4>Objetivos do recall</h4>
+                <p>Como podemos verificar dos pontos acimas apresentados, o recall tem por objetivo proteger os consumidores e obrigar os fornecedores a fazerem as devidas comunicações em caso de conhecimento de situações de nível de risco, periculosidade ou nocividade de produtos ou serviços colocados no mercado, que não eram de conhecimento do fornecedor, e, portanto, não foram devidamente comunicadas aos consumidores no momento da aquisição dos produtos ou serviços. </p>
+                <p>A obrigação do fornecedor é realizar uma ampla comunicação, utilizando todos os meios de comunicação disponíveis, para atingir todos ou o máximo de consumidores que adquiriram ou estão em posse dos produtos. </p>
+                <p>Conforme observa Andrea da Silva Souza Sanchez, cumpre ainda ao fornecedor indicar as medidas preventivas que o consumidor deve adotar em relação ao produto e serviço até que o mesmo seja reparado ou substituído.15 </p>
+                <p>Nesta trilha, observa José Geraldo Brito Filomeno que a principal função do recall é a prevenção dos danos aos consumidores ou a terceiros e ainda complementa que o recall não é uma ação discricionária do fornecedor, mas sim uma obrigação.16 </p>
+                <p>Ainda podemos observar que no caso de o consumidor não ser encontrado, o fornecedor ainda é responsável pelos acidentes de consumo, conforme descritos nos arts. 12 e 14 do CDC, ou seja, não existe exclusão da responsabilidade daquele que colocou o produto ou serviço no mercado de consumo.17 </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+
+    <div class="card-header d-flex align-items-center">
+        <h6 class="mb-0"><i class="fa-regular fa-circle-info me-2"></i> Detalhes</h6>
+        <div class="d-inline-flex ms-auto">
+            <a class="text-body" data-card-action="collapse">
+                <i class="ph-caret-down"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse show">
+        <div class="card-body panel-container">
+            <div class="row w-100 flex-xxl-nowrap">
+                <div class="col-12 col-xxl-6">
+                    <div class="card mb-0">
+                        <div class="card-header">
+                            <h6 class="mb-0">
+                                Veículo
+                            </h6>
+                        </div>
+                        <div class="card-body snippet-container">
+                            <infosnippet cssclass="me-2" caption="Chassi:" texto="9BGRR48F0EG347063" icon-class="fa-light fa-engine" />
+                            <infosnippet cssclass="me-2" caption="Modelo:" texto="CELTA 1.0L LT ADVAN" icon-class="fa-light fa-car" />
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-xxl-6">
+                    <div class="card">
+                        <div class="card-header">
+                            <h6 class="mb-0">
+                                Situação da Convocação
+                            </h6>
+                        </div>
+                        <div class="card-body snippet-container">
+                            <div class="c-info-snippet v-info-snippet me-2">
+                                <div class="info-snippet-caption fw-semibold">
+                                    <i class="fa-light fa-shoe-prints me-2"></i> Situação Atual
+                                </div>
+                                <div class="text-center">
+                                    <span class="badge bg-warning">Buscando Contato</span>
+                                </div>
+
+                            </div>
+                            <infosnippet cssclass="me-2" caption="Iniciado em:" texto="22/01/2022 17:42" icon-class="fa-light fa-play" />
+                            <infosnippet cssclass="me-2" caption="Finalizado em:" icon-class="fa-light fa-flag-checkered" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+<div class="card">
+
+    <div class="card-header d-flex align-items-center">
+        <h6 class="mb-0"><i class="fa-regular fa-address-book me-2"></i> Contatos</h6>
+    </div>
+
+
+    <div class="card-body">
+
+        <div class="card">
+            <div class="card-header d-flex align-items-center">
+                <h6 class="mb-0"><i class="fa-solid fa-phone me-2"></i> Dados da Convocação</h6>
+                <div class="d-inline-flex ms-auto">
+                    <a class="text-body" data-card-action="collapse">
+                        <i class="ph-caret-down"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collapse">
+                <div class="card-body">
+
+                    <formtextitem caption="Possível Proprietário:" value="Eleison Christiano" readonly="true" col-label-quant="2"></formtextitem>
+                    <div class="row">
+                        <div class="col offset-2">
+
+                            <div class="telefone telefone-ok">
+                                <span>11 4616-9265</span>
+                                <div>
+                                    <i class="fa fa-times"></i>
+                                    <i class="fa-light fa-info-circle"></i>
+                                    <i class="fa fa-check"></i>
+                                </div>
+                            </div>
+
+                            <div class="telefone telefone-ok">
+                                <span>11 9.9810-0510</span>
+                                <div>
+                                    <i class="fa fa-times"></i>
+                                    <i class="fa-light fa-info-circle"></i>
+                                    <i class="fa fa-check"></i>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <table class="table table-borderless tbl-fones">
+                    <thead>
+                        <tr>
+                            <th>Telefone</th>
+                            <th>Status</th>
+                            <th>Data</th>
+                            <th>Operador</th>
+                            <th>Definição</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold">11 4616-9265</td>
+                            <td>
+                                <span class="badge bg-danger">INVÁLIDO</span>
+                            </td>
+                            <td>
+                                26/01/2022 16:21
+                            </td>
+                            <td>
+                                Juliana Souza
+                            </td>
+                            <td>
+                                Não foi possível efetuar contato com o telefone
+                            </td>
+                            <td>
+                                <i class="fa fa-pencil"></i>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">11 9.9810-0510</td>
+                            <td><span class="badge bg-warning">INDICAÇÃO</span></td>
+
+                            <td>
+                                26/01/2022 17:10
+                            </td>
+                            <td>
+                                Juliana Souza
+                            </td>
+                            <td>
+                                Indicação do possível proprietário
+                            </td>
+                            <td>
+                                <i class="fa fa-pencil"></i>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <div class="card-header d-flex align-items-center">
+                <h6 class="mb-0"><i class="fa-solid fa-phone me-2"></i> Dados da Convocação</h6>
+                <div class="d-inline-flex ms-auto">
+                    <a class="text-body" data-card-action="collapse">
+                        <i class="ph-caret-down"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collapse show">
+                <div class="card-body">
+
+                    <formtextitem caption="Possível Proprietário:" value="Vilma Araújo" readonly="true" col-label-quant="2"></formtextitem>
+
+                    <div class="row">
+                        <div class="col offset-2">
+
+                            <div class="telefone telefone-ok">
+                                <span>11 4616-9265</span>
+                                <div>
+                                    <i class="fa fa-times"></i>
+                                    <i class="fa-light fa-info-circle"></i>
+                                    <i class="fa fa-check"></i>
+                                </div>
+                            </div>
+
+                            <div class="telefone telefone-ok">
+                                <span>11 9.9810-0510</span>
+                                <div>
+                                    <i class="fa fa-times"></i>
+                                    <i class="fa-light fa-info-circle"></i>
+                                    <i class="fa fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="telefone">
+                                <span>11 9.8236-8004</span>
+                                <div>
+                                    <i class="fa fa-times"></i>
+                                    <i class="fa-light fa-info-circle"></i>
+                                    <i class="fa fa-check"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <table class="table table-borderless tbl-fones">
+                    <thead>
+                        <tr>
+                            <th>Telefone</th>
+                            <th>Status</th>
+                            <th>Data</th>
+                            <th>Operador</th>
+                            <th>Definição</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold">11 4616-9265</td>
+                            <td>
+                                <span class="badge bg-danger">INVÁLIDO</span>
+                            </td>
+                            <td>
+                                26/01/2022 16:21
+                            </td>
+                            <td>
+                                Juliana Souza
+                            </td>
+                            <td>
+                                Não foi possível efetuar contato com o telefone
+                            </td>
+                            <td>
+                                <i class="fa fa-pencil"></i>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">11 9.9810-0510</td>
+                            <td><span class="badge bg-danger">INVÁLIDO</span></td>
+
+                            <td>
+                                26/01/2022 17:10
+                            </td>
+                            <td>
+                                Juliana Souza
+                            </td>
+                            <td>
+                                Não há relação do telefone
+                            </td>
+                            <td>
+                                <i class="fa fa-pencil"></i>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="card-footer text-end">
+                    <laddabutton caption="Não é o Proprietário" icon-class="fa-solid fa-skull-crossbones" cor-class="btn-danger" tamanho-class="btn-sm"></laddabutton>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+
+</div>
+<div class="card">
+    <div class="card-header d-flex align-items-center">
+        <h6 class="mb-0"><i class="fa-sharp fa-solid fa-bullseye-arrow mr-2"></i> Resultado</h6>
+        <div class="d-inline-flex ms-auto">
+            <a class="text-body" data-card-action="collapse">
+                <i class="ph-caret-down"></i>
+            </a>
+        </div>
+    </div>
+    <div class="collapse">
+        <div class="card-body">
+        </div>
+    </div>
+
+</div>

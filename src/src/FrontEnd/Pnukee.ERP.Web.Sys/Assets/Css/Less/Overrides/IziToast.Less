@@ -1,0 +1,41 @@
+html{
+	.body{
+		.iziToast{
+			box-shadow: rgb(0 0 0 / 5%) 0px 6px 24px 0px, 
+			rgb(0 0 0 / 8%) 0px 0px 0px 1px;
+			font-family: var(--font-family-sans-serif);
+			& > .iziToast-progressbar  {
+				&>div{
+					border-radius: 0 0 .25rem .25rem;
+				}
+			}
+			&.iziToast-balloon > div{
+				border-radius: 0 0 0 .25rem;
+			}
+
+		}
+	}
+}
+.iziToast > .iziToast-body
+.iziToast-inputs > input:not([type="checkbox"]):not([type="radio"]),
+.iziToast > .iziToast-body .iziToast-inputs > select {
+	border-radius: 0.25rem;
+}
+.iziToast{
+	.iziToast-body{
+		.iziToast-title{
+			margin-bottom: var(--spacer-2);
+		}
+	}
+}
+.iziToast:after {
+	border-radius: 0.25rem;
+}
+
+.iziToast:not(.iziToast-rtl) .iziToast-cover {
+	border-radius: 0.25rem 0 0 0.25rem;
+}
+
+.iziToast.iziToast-rtl .iziToast-cover {
+	border-radius: 0 0.25rem 0.25rem 0;
+}

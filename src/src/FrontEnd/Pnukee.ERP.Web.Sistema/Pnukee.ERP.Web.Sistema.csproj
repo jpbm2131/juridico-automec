@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Serilog" Version="4.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\Shared\Pnukee.ERP.Core\Pnukee.ERP.Core.csproj" />
+        <ProjectReference Include="..\Pnukee.ERP.Core.FrontEnd\Pnukee.ERP.Core.FrontEnd.csproj" />
+        <ProjectReference Include="..\Pnukee.ERP.Web.Models\Pnukee.ERP.Web.Models.csproj" />
+    </ItemGroup>
+
+</Project>

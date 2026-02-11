@@ -1,0 +1,43 @@
+﻿@page "/recall"
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.IndexModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+
+}
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+
+@if (Model.ErroDeCarga)
+{
+
+
+    <div class="card">
+
+        <div class="erro-area mt-4">
+
+            <i class="fa fa-warning"></i>
+            <p>Ocorreu um erro obtendo os dados operacionais de recalls.</p>
+            <p>Tente novamente mais tarde</p>
+        </div>
+
+    </div>
+
+} else
+{
+
+    <div class="card">
+
+        <div class="card-header d-flex align-items-center py-0">
+            <h6 class="mb-0 py-3">Recalls Ativos</h6>
+        </div>
+        <webcontrol webcontrol="@Model.GridRecalls"></webcontrol>
+    </div>
+
+}

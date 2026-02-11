@@ -1,0 +1,230 @@
+﻿@page "/recall/reports/convocacao/{VeiculoID:int?}"
+@using Pnukee.ERP.Web.Sys.Dev.Recall.Models
+@using Pnukee.Framework.Net.Cadastal.Contatos
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.ConvocacaoReportModel
+@{
+}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Relatório de Convocação</title>
+    <link rel="stylesheet" href="/assets/css/Master/all.min.css?v=@Guid.NewGuid().ToString()" />
+    <link rel="stylesheet" href="/assets/Css/Pages/Master.css?v=@Guid.NewGuid().ToString()" />
+    <link rel="stylesheet" href="/assets/Css/Pages/Report.css?v=@Guid.NewGuid().ToString()" />
+</head>
+<body>
+
+    <header class="d-flex justify-content-between">
+        <div>
+            <img src="/assets/Images/logo.svg" width="160" alt="" />
+        </div>
+        <div>
+            Emitido para: <br />
+            <h4 class="">@Model.Sessao.Cliente.Nome</h4>
+
+        </div>
+    </header>
+
+    <main>
+
+        <h1 class="text-center">Relatório de Convocação</h1>
+
+        <section>
+            <h2>Sumário</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Data do Relatório</th>
+                        <th>Recall</th>
+                        <th>Emitido Por</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@DateTime.Now.ToString("g")</td>
+                        <td>@Model.Dados.Recall.Codigo - @Model.Dados.Recall.Motivo</td>
+                        <td>@Model.Sessao.Operador.Nome</td>
+                    </tr>
+                </tbody>
+            </table>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Ínicio da Convocação</th>
+                        <th>Término da Convocação</th>
+                        <th>Tempo de Convocação</th>
+                        <th>Status Final</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Model.Dados.Convocacao.DataInicio.ToString("g")</td>
+                        <td>@Model.Dados.Convocacao.DataFim.ToString("g")</td>
+                        <td>@Model.Duracao</td>
+                        <td>@Model.Dados.Convocacao.Status.ToNome()</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Veículo</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Chassi</th>
+                        <th>Placa</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Model.Dados.Veiculo.Marca</td>
+                        <td>@Model.Dados.Veiculo.Modelo</td>
+                        <td>@Model.Dados.Veiculo.Chassi</td>
+                        <td>@Model.Dados.Veiculo.Placa</td>
+                        <td>@Model.Dados.Veiculo.Status.ToNome()</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Possíveis Proprietários</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Doc</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (Proprietario Prop in Model.Dados.Veiculo.Proprietarios)
+                    {
+                        var SafeUDoc = (Prop.UDoc is not null) ? Prop.UDoc.ToString(true) : "N/D";
+
+                        <tr>
+                            <td>@Prop.Nome.PCase()</td>
+                            <td>@SafeUDoc</td>
+                            <td>@Prop.Status.ToNome()</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Contatos Efetuados</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Telefone</th>
+                        <th>Operador</th>
+                        <th>Status</th>
+                        <th>Info</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (Proprietario Prop in Model.Dados.Veiculo.Proprietarios)
+                    {
+                        foreach (TelefoneModel Fone in Prop.Contatos.Telefones)
+                        {
+                            foreach (LogModelo<StatusDeTelefoneDeProprietario> FoneLog in Fone.Logs)
+                            {
+
+                                <tr>
+                                    <td>@FoneLog.Data.ToString("g")</td>
+                                    <td class="text-nowrap">@Telefone.TryParse(Fone.Telefone).ToString(true)</td>
+                                    <td>@FoneLog.Operador.Nome</td>
+                                    <td>@FoneLog.Status.ToNome()</td>
+                                    <td>@FoneLog.Log</td>
+                                </tr>
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Agendamentos</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Agendado Para</th>
+                        <th>Operador</th>
+                        <th>Status</th>
+                        <th>Info</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.Dados.Agendamentos.SafeCount() == 0)
+                    {
+
+                        <tr>
+                            <td colspan="5">Não houve agendamento para esta convocação</td>
+                        </tr>
+
+                    } else
+                    {
+                        foreach (Agendamento Agendamento in Model.Dados.Agendamentos)
+                        {
+                            foreach (LogModelo<StatusDeAgendamento> AgendamentoLog in Agendamento.Logs)
+                            {
+
+                                <tr>
+                                    <td>@AgendamentoLog.Data.ToString("g")</td>
+                                    <td>@Agendamento.Data.ToString("d")</td>
+                                    <td>@AgendamentoLog.Operador.Nome</td>
+                                    <td>@AgendamentoLog.Status.ToNome()</td>
+                                    <td>@AgendamentoLog.Log</td>
+                                </tr>
+
+                            }
+                        }
+                    }
+
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Observações</h2>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Operador</th>
+                        <th>Observação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.Dados.Observacoes.SafeCount() == 0)
+                    {
+
+                        <tr>
+                            <td colspan="3">Não há observações para esta convocação</td>
+                        </tr>
+
+                    } else
+                    {
+                        foreach (ObservacaoDeConvocacao Obs in Model.Dados.Observacoes)
+                        {
+                            <tr>
+                                <td>@Obs.Data.ToString("g")</td>
+                                <td>@Obs.Operador.Nome</td>
+                                <td>@Obs.Observacao</td>
+                            </tr>
+                        }
+                    }
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

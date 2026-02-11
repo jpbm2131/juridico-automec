@@ -1,0 +1,89 @@
+﻿@*
+    Layout Básico base do ERP
+    => Herdada de _Layout.cshtml
+*@
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    @await RenderSectionAsync("Scripts", false)
+}
+@RenderBody()
+
+@section PageHeader{
+    @await RenderSectionAsync("PageHeader")
+}
+@section PageFooter{
+    @await RenderSectionAsync("PageFooter")
+}
+
+@section RSideBar{
+
+	<!-- Secondary sidebar -->
+	<div class="sidebar sidebar-secondary sidebar-expand">
+
+@*		<!-- Expand button -->
+		<button type="button" class="btn btn-sidebar-expand sidebar-control sidebar-secondary-toggle h-100">
+			<i class="ph-caret-right"></i>
+		</button>
+		<!-- /expand button -->
+		<!-- Header -->
+		<div class="sidebar-section sidebar-section-body d-flex align-items-center border-bottom">
+			<h5 class="mb-0">Sidebar</h5>
+			<div class="ms-auto">
+				<button type="button" class="btn btn-light border-transparent btn-icon rounded-pill btn-sm sidebar-control sidebar-secondary-toggle d-none d-lg-inline-flex">
+					<i class="ph-arrows-left-right"></i>
+				</button>
+
+				<button type="button" class="btn btn-light border-transparent btn-icon rounded-pill btn-sm sidebar-mobile-secondary-toggle d-lg-none">
+					<i class="ph-x"></i>
+				</button>
+			</div>
+		</div>
+        <!-- /header -->*@
+	    
+        @await RenderSectionAsync("RSideBarStickHeader", false)
+
+        <!-- Sidebar content -->
+    <div class="sidebar-content">
+        
+@*        <!-- Sidebar search -->
+        <div class="sidebar-section">
+            <div class="sidebar-section-header border-bottom">
+                <span class="fw-semibold">Sidebar search</span>
+                <div class="ms-auto">
+                    <a href="#sidebar-search" class="text-reset" data-bs-toggle="collapse">
+                        <i class="ph-caret-down collapsible-indicator"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="collapse show" id="sidebar-search">
+                <div class="sidebar-section-body">
+                    <div class="form-control-feedback form-control-feedback-end">
+                        <input type="search" class="form-control" placeholder="Search">
+                        <div class="form-control-feedback-icon">
+                            <i class="ph-magnifying-glass opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /sidebar search -->*@
+
+
+        @await RenderSectionAsync("RSideBarContent")
+
+
+
+    </div>
+    
+    
+    @await RenderSectionAsync("RSideBarStickFooter",false);
+
+    <!-- /sidebar content -->
+
+	</div>
+	<!-- /secondary sidebar -->
+}

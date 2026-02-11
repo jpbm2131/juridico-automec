@@ -1,0 +1,31 @@
+﻿@page "/recall/recalls"
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.RecallsModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Recall/Recalls CSS" />
+    <bundle name="Recall/Recalls JS" />
+}
+@section PageHeader{
+    <WebControl webcontrol="@Model.Html.Header"></WebControl>
+}
+@section PageFooter{
+    Footer
+}
+<div class="card">
+    <div class="card-header d-flex align-items-center py-0">
+        <h6 class="py-3 mb-0">
+            <i class="fa-solid fa-car-wrench me-2"></i>
+            Recalls Cadastrados
+        </h6>
+        <div class="ms-auto my-auto">
+            <a href="/recall/admin/cadastrar">
+                <button type="button" class="btn btn-sm btn-primary"><i class="fa-solid fa-plus me-2"></i> Cadastrar Novo</button>
+            </a>
+        </div>
+    </div>
+    <WebControl webcontrol="@Model.GridRecalls"></WebControl>
+</div>
+

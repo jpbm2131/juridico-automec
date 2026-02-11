@@ -1,0 +1,232 @@
+﻿@page "{id:int?}"
+@model Pnukee.ERP.Web.Modulos.Automec.Juridico.Areas.Juridico.Pages.ProcessoModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Juridico/Processo Css" />
+    <bundle name="Juridico/Processo JS" />
+    @Html.Raw(Model.ScriptDePagina)
+}
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+
+
+<div id="vForm" class="card">
+    <div class="card-body">
+        <div class="row">
+            <div class="col-6">
+                <fieldset>
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Dados do Processo
+                    </legend>
+
+                    <formtextitem caption="N° do Processo:" value="@Model.Processo.Numero" required="true" form-id="txtProcesso" placeholder="Informe o número do processo" maxlength="30" />
+                    <formlista caption="Natureza:" disable-margin-bottom="true" placeholder="Selecione a natureza do processo" form-id="cmbNaturezas">
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarNatureza"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsNatureza"></WebControl>
+                    </formlista>
+                    <formtextitem form-id="txtComarca" caption="Comarca:" value="@Model.Processo.Comarca" placeholder="Informe a comarca" />
+                    <formtextitem form-id="txtVara" caption="Vara:" value="@Model.Processo.Vara" placeholder="Informe a vara" />
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Partes
+                    </legend>
+                    <div class="c-partes">
+                        <div class="partes-container js-partes-container">
+                            <div class="container-empty">Adicione partes ao processo</div>
+                            <webcontrol webcontrol="@Model.GridPartes" />
+                        </div>
+                        <div class="pnl js-partes-form bg-gray mb-3">
+                            <div class="row">
+                                <label class="col-xl-3 col-xxl-2 col-form-label">
+                                    Parte:
+                                </label>
+                                <div class="col">
+                                    <div class="d-flex">
+                                        <div style="flex-grow: 1;">
+                                            <input type="text" value="" required class="form-control" id="txtPartes" />
+                                        </div>
+                                        <div class="form-check form-switch align-self-center ms-2">
+                                            <input type="checkbox" id="chkPoloAtivo" class="form-switch form-check-input" value="" />
+                                            <label class="form-check-label text-nowrap" for="chkParteAtiva">Polo Ativo</label>
+                                        </div>
+                                        <div class="separador"></div>
+                                        <actionbuttons botoesdemarcados="true">
+                                            <okactionbutton></okactionbutton>
+                                        </actionbuttons>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Audiências
+                    </legend>
+                    <div class="c-audiencias">
+                        <div class="audiencias-container js-audiencias-container">
+                            <div class="container-empty">Adicione audiências ao processo</div>
+                            <webcontrol webcontrol="@Model.GridAudiencias" />
+                        </div>
+
+                        <div class="pnl audiencia-form js-audiencia-form bg-gray @(Model.PermiteManipularAudiencia ? "" : "d-none")">
+                            <div class="d-flex">
+                                <div class="row" style="flex:1;">
+                                    <div class="col">
+                                        <FormDataItem form-id="txtData" class="mb-0" required="true" min="@DateTime.Now" caption="Data:" col-label-quant="4" />
+                                    </div>
+                                    <div class="col">
+                                        <FormHoraItem form-id="txtHora" class="mb-0" required="true" caption="Hora:" col-label-quant="4" />
+                                    </div>
+                                </div>
+                                <div class="separador"></div>
+                                <div class="action-buttons action-buttons-marked"><i class="action-button fa-solid fa-check text-success js-act-confirm" data-action="confirm" title="Confirmar"></i></div>
+                            </div>
+                        </div>
+
+                        <formlista caption="Tipo:" placeholder="Selecione o tipo" form-id="cmbTipos" class="mt-3">
+                            <formlistagroup>
+                                <webcontrol webcontrol="@Model.BtnAdicionarTipos"></webcontrol>
+                            </formlistagroup>
+                            <option></option>
+                            <WebControl webcontrols="@Model.OptionsTipos"></WebControl>
+                        </formlista>
+
+                    </div>
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Dados Internos
+                    </legend>
+
+                    <formlista caption="Unidade:" col-text-quant="9-5" placeholder="Selecione" form-id="cmbUnidades" disable-margin-bottom=true>
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarUnidades"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsUnidades"></WebControl>
+                    </formlista>
+                    <formlista caption="Unidade 2:" col-text-quant="9-5" placeholder="Selecione" form-id="cmbUnidades2" disable-margin-bottom=true>
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarUnidades"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsUnidades2"></WebControl>
+                    </formlista>
+
+                    <formtextitem form-id="txtDepartamento" value="@Model.Processo.Departamento" caption="Departamento:" placeholder="Informe o departamento" />
+                    <formtextitem form-id="txtFuncaoExercida" value="@Model.Processo.FuncaoExercida" caption="Função exercida:" placeholder="Informe a função" />
+                    <formtextitem form-id="txtGerente" caption="Gerente:" value="@Model.Processo.Gerente" placeholder="Informe o nome do gerente na época" />
+                    <formtextitem form-id="txtValorDaCausa" value="@Model.ValorCausa" caption="Valor da Causa:" placeholder="Informe o Valor" />
+                    <formtextarea form-id="txtMotivos" caption="Motivos:" value="@Model.Processo.Motivos" text-area-rows="4" />
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Pedidos
+                    </legend>
+                    <div class="c-pedidos">
+                        <div class="pedidos-container js-pedidos-container">
+                            <div class="container-empty">Adicione pedidos ao processo</div>
+                            <webcontrol webcontrol="@Model.GridPedidos" />
+                        </div>
+                        <div class="pnl js-pedidos-form bg-gray mb-3">
+                            <div class="row">
+                                <label class="col-xl-3 col-xxl-2 col-form-label">
+                                    Pedido:
+                                </label>
+                                <div class="col">
+                                    <div class="d-flex">
+                                        <div style="flex-grow: 1;">
+                                            <input type="text" value="" required class="form-control" id="txtPedido" />
+                                        </div>
+                                        <div class="separador"></div>
+                                        <actionbuttons botoesdemarcados="true">
+                                            <okactionbutton></okactionbutton>
+                                        </actionbuttons>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Andamento Atual do Processo
+                    </legend>
+                    <formlista caption="Status:" placeholder="Selecione o Status" form-id="cmbStatus" disable-margin-bottom=true>
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarStatus"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsStatus"></WebControl>
+                    </formlista>
+
+                    <formtextarea form-id="txtAndamento" caption="Andamento:" text-area-rows="4" value="@Model.Processo.Andamento" />
+
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Conclusão
+                    </legend>
+                    <formlista caption="Probabilidade:" placeholder="Selecione a probabilidade" form-id="cmbProbabilidades" disable-margin-bottom=true>
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarProbabilidades"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsProbabilidades"></WebControl>
+                    </formlista>
+                    <formlista caption="Resultado:" placeholder="Selecione o Resultado" form-id="cmbResultados">
+                        <formlistagroup>
+                            <webcontrol webcontrol="@Model.BtnAdicionarResultadoa"></webcontrol>
+                        </formlistagroup>
+                        <option></option>
+                        <WebControl webcontrols="@Model.OptionsResultados"></WebControl>
+                    </formlista>
+
+                </fieldset>
+            </div>
+            <div class="col-6">
+                <fieldset>
+                    <legend class="fs-base fw-bold border-bottom pb-2 mb-3">
+                        Arquivos do Processo
+                    </legend>
+
+
+                    <div class="card">
+                        <div class="card-header d-sm-flex justify-content-between">
+                            <h6 class="mb-sm-0">Arquivos do Processo</h6>
+                            <webcontrol webcontrol="@Model.ProgressBarDeEspaco"></webcontrol>
+                        </div>
+
+                        <div class="card-body @(@Model.PermiteUpload ? "" : "d-none")">
+                            <dropzone id="DropZone" mode="IMPERATIVO" />
+                        </div>
+
+                        <webcontrol webcontrol="@Model.TabelaArquivos" id="tblDownloads" />
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-footer bg-light hstack gap-3 justify-content-between">
+        <div class="text-danger">
+            @Html.Raw(Model.HtmlPermissaoMensagem)
+        </div>
+        <laddabutton caption="Salvar Processo" class="@Model.ClassBtnSalvarProcesso" tamanho-class="btn-sm" id="BtnSaveProc" icon-class="fa-solid fa-floppy-disk"></laddabutton>
+    </div>
+</div>

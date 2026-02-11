@@ -1,0 +1,17 @@
+juridico-operador,Operador Jurídico,Informação estabelecendo que um operador faz parte do módulo jurídico,1,Juridico,0
+juridico-cadastrar-processo,Cadastrar processo,Permite ou restringe o cadastro de novos processos no sistema,1,Jurídico,0
+juridico-listar-processos,Listar processos,Permite ou restringe a listagem de processos,1,Jurídico,0
+juridico-visualizar-processos,Visualizar detalhes de processo,Permite ou restringe a visualização de detalhes do processo,1,Jurídico,0
+juridico-editar-processos,Alterar dados de processo,Permite ou restringe a alteração de dados do processo,1,Jurídico,0
+juridico-anexar-arquivos,Anexar arquivo a processos,Permite ou restringe a adição de arquivos a processos,1,Jurídico,0
+juridico-excluir-arquivos,Excluir arquivos de processos,Permite ou restringe a exclusão de arquivos a processos,1,Jurídico,0
+juridico-baixar-arquivos,Baixar arquivos de processos,Permite ou restringe a obtenção de arquivos do processo,1,Jurídico,0
+juridico-manipular-audiencias,Cadastrar audiências,Permite ou restringe o cadastro de audiências,1,Jurídico,0
+juridico-gerenciar-naturezas,Gerenciar naturezas,Permite ou restringe a manipulação de tipos naturezas de processo,1,Jurídico,0
+juridico-gerenciar-unidades,Gerenciar unidades,Permite ou restringe a manipulação de unidades da empresa,1,Jurídico,0
+juridico-gerenciar-propabilidades,Gerenciar probabilidades,Permite ou restringe a manipulação de tipos de probabilidades para processos,1,Jurídico,0
+juridico-gerenciar-resultados,Gerenciar resultados,Permite ou restringe a manipulação de tipos de resultados para processos,1,Jurídico,0
+juridico-gerenciar-tipos,Gerenciar tipos,Permite ou restringe a manipulação de tipos de processos,1,Jurídico,0
+juridico-gerenciar-status,Gerenciar status,Permite ou restringe a manipulação de status de processos,1,Jurídico,0
+juridico-admin,Adminsitrador Jurídico,Administrador do módulo jurídico,1,Jurídico,1
+juridico-mgr-operadores,Gerenciar operadores,Permite ou restringe o gerenciamento de operadores,1,Jurídico,0

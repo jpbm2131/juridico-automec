@@ -1,0 +1,27 @@
+﻿using System.ComponentModel.DataAnnotations;
+using Mapster;
+using Pnukee.ERP.ErpMec.Recall.DTOs;
+using Pnukee.ERP.Interfaces.Atributos;
+using Pnukee.Framework.Net;
+
+namespace Pnukee.ERP.ErpMec.Recall.Models.Request;
+
+public class Operador
+{
+    [Requerido()]
+    public string Nome { get; set; }
+    [EmailAddress(ErrorMessage = "O e-mail não é válido")]
+    public string Email { get; set; }
+    public bool Bloqueado { get; set; }
+    public string[] Permissoes { get; set; }
+    public string[] Proibicoes { get; set; }
+    public int? PerfilID { get; set; } = 0;
+
+    public OperadorDeModulo ToDTO(int ClienteID)
+    {
+        var Ret = new OperadorDeModulo();
+        this.Adapt(Ret);
+        this.Nome = this.Nome.PCase();
+        return Ret;
+    }
+}

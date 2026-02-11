@@ -1,0 +1,17 @@
+{
+	"folders":
+	[
+		{
+			"path": ".",
+		}
+	],
+	"settings":
+	{
+		"less2css":
+		{
+			"lessBaseDir": "./Less/",
+			"outputDir": "shadow",
+			"base_dir": "../"
+		}
+	}
+}

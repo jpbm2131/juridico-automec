@@ -1,0 +1,103 @@
+﻿@page
+@model Pnukee.ERP.Web.Sys.Pages.System.MenuMakerModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="System/Menu Maker CSS" />
+    <bundle name="System/Menu Maker JS" />
+}
+@section PageHeader{
+    <WebControlTagHelper webcontrol="@Model.Html.Header"></WebControlTagHelper>
+}
+@section PageFooter{
+    Footer
+}
+
+<div class="card">
+    <div class="card-body">
+        <div class="tree-panels">
+            <div class="tree-container">
+                <table id="TreeView" class="table">
+                    <colgroup>
+                        <col class="grid-col-titulo" />
+                        <col class="grid-col-link" />
+                        <col class="grid-col-icone" />
+                        <col class="grid-col-permissoes" />
+                        <col class="grid-col-ig" />
+                    </colgroup>
+                    <thead>
+                    <tr>
+                        <th>Titulo</th>
+                        <th>Link</th>
+                        <th>Ícone</th>
+                        <th>Permissões</th>
+                        <th title="Ínicio de Grupo">I.G.</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <input type="text" class="form-control"/>
+                        </td>
+                        <td>
+                            <input type="text" class="form-control"/>
+                        </td>
+                        <td>
+                            <input type="text" class="js-token form-control"/>
+                        </td>
+                        <td>
+                            <input type="checkbox" class="form-check" value=""/>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="form">
+                <div class="card ms-3 mb-0">
+                    <div class="card-header">
+                        <h6 class="hstack gap-2 mb-0">
+                            <i class="ph-gear"></i>
+                            Dados do Menu
+                        </h6>
+                    </div>
+                    <div class="card-body">
+                        <formtextitem caption="Caption:"></formtextitem>
+                        <formtextitem caption="Link:"></formtextitem>
+                        <formtextitem caption="Ícone:"></formtextitem>
+                        <formtextitem caption="Permissões:" form-id="txtPermissoes"></formtextitem>
+                        <formswitch caption="Ínicio de Grupo:"></formswitch>
+                    </div>
+                    <div class="card-footer d-sm-flex justify-content-sm-between">
+                        <ul class="list-inline mb-0">
+                            <li class="list-inline-item"><i class="fa-solid fa-plus"></i></li>
+                            <li class="list-inline-item"><i class="fa-solid fa-down"></i></li>
+                            <li class="list-inline-item"><i class="fa-solid fa-right"></i></li>
+                        </ul>
+
+                        <ul class="list-inline mb-0 mt-2 mt-sm-0">
+                            <li class="list-inline-item"><a href="#">Download</a></li>
+                            <li class="list-inline-item"><a href="#">Upload</a></li>
+                            <li class="list-inline-item"><a href="#">Generate</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card-footer hstack gap-3 justify-content-between">
+        <div>
+            <laddabutton cor-class="btn-primary js-btn-add-menu" data-posicao="after" id="btnAddMenu" caption="Adicionar Menu" icon-class="fa fa-down" tamanho-class="btn-sm"></laddabutton>
+            <laddabutton cor-class="btn-primary js-btn-add-menu" data-posicao="child" id="btnAddSubMenu" caption="Adicionar Menu" icon-class="fa fa-right" tamanho-class="btn-sm"></laddabutton>
+        </div>
+        <div>
+            <laddabutton cor-class="btn-success" id="btnImport" icon-class="fa fa-upload" tamanho-class="btn-sm"></laddabutton>
+            <laddabutton cor-class="btn-success" id="btnExport" caption="Exportar Menu" icon-class="fa fa-download" tamanho-class="btn-sm"></laddabutton>
+        </div>
+    </div>
+    
+  
+</div>

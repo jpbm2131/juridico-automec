@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Pnukee.Framework.Net" Version="1.1.8" />
+        <PackageReference Include="Serilog" Version="4.0.1" />
+        <ProjectReference Include="..\..\Shared\Pnukee.ERP.Core\Pnukee.ERP.Core.csproj" />
+    </ItemGroup>
+
+</Project>

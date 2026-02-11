@@ -1,0 +1,41 @@
+@keyframes LoaderAnim {
+  0% { background-position: 0 0; }
+  100% { background-position: 50px 50px; }
+}    
+.wrap-loaderbar{
+
+  border: 3px solid #247297;
+  position: relative;
+  padding: 3px;
+  width: inherit;
+  border-radius: 5px;
+  display: inline-block;
+
+  .bar {
+
+    margin: auto;
+    width: 400px;
+    height: 40px;
+    overflow: hidden;
+    background-size:100px 100px;
+    background-image: linear-gradient(-45deg,
+                                      var(--primary) 25%, var(--gray-400) 25%, 
+                                      var(--gray-400) 50%, var(--primary)  50%,
+                                      var(--primary)  75%, var(--gray-400) 75%);
+    animation: LoaderAnim 1s linear infinite;
+    border-radius: 5px;
+
+    p {
+      color: #7c7c7c;
+      text-transform: uppercase;
+      vertical-align: bottom;
+      line-height: 2.5rem;
+      text-shadow: 1px 1px 0px white;
+      font-weight: 900;
+      display: inline;
+      background-color: rgb(255 255 255 / 80%);
+      box-shadow: 0px 0px 20px 12px white;
+    }
+  }
+}
+

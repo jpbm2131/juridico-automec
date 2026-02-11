@@ -1,0 +1,452 @@
+@Riscado: {
+
+	text-decoration: line-through;
+	font-style: italic;
+	opacity: 0.5;
+
+};
+.c-info-snippet{
+	.info-snippet-caption{
+		margin-bottom: var(--spacer-1);
+	}
+
+}
+.c-contato-info{
+	.telefone{
+		border: 1px solid var(--border-color);
+		margin-right: var(--spacer-2);
+		padding: var(--spacer-2);
+		border-radius: var(--border-radius);
+	}
+}
+
+
+
+.c-contato-info{
+	.badge{
+		text-transform: uppercase;
+	}
+	.badge-hist-status-4{
+		background-color: var(--success);
+	}
+	.badge-hist-status-2{
+		background-color: var(--danger);
+	}
+	.badge-hist-status-6{
+		background-color: var(--warning);
+	}
+	.badge-hist-status-7{
+		background-color: var(--primary);
+	}
+}
+
+.conv-concluida{
+
+	.c-contato-info{
+		.telefone{
+			span{
+				@Riscado();	
+			}
+			.action-button{
+				color: var(--disabled) !important;
+				pointer-events: none !important;
+			}
+			.action-buttons{
+				display: none;
+			}
+		}
+
+		.card-footer{
+			display: none;
+		}
+	}
+
+}
+.c-info-snippet{
+	.badge{
+		text-transform: uppercase;
+		font-size: .65rem;
+		width: 180px;
+	}
+	.badge-status-1{
+		background-color: var(--warning);
+	}
+	.badge-status-2{  //Agendado
+		background-color: purple;
+	}
+	.badge-status-3{ //Não Localizado
+		background-color: var(--danger);
+	}
+	.badge-status-4{//Recall Efetuado (Interno)
+		background-color: var(--success);
+	}
+	.badge-status-5 { //Recall Efetuado (Externo)
+		background-color: darkkhaki;
+	}
+	.badge-status-6{ //Ignorado
+		background-color: var(--success);	
+	}
+	.badge-status-7{ //Fora Circulação
+		background-color: var(--success);		
+	}
+	.badge-status-50{ //Prop Atualizado
+		background-color: var(--success);			
+	}
+}
+
+.c-grid-historico{
+	td{
+		padding-top: var(--spacer-1);
+		padding-bottom: var(--spacer-1);
+		&:nth-child(1){
+			width: 180px;
+		}
+		&:nth-child(2){
+			width: 180px;
+			text-align: center;
+		}
+	}
+	.badge {
+		text-transform: uppercase;
+		font-size: .65rem;
+		width: 150px;
+	}
+
+	.badge-status-0{
+		background-color: var(--gray-500);
+	}
+
+	&.logs-statusdeveiculo{
+		.badge-status-1{
+			background-color: var(--warning);
+		}
+		.badge-status-2{
+			background-color: var(--primary)	
+		}
+		.badge-status-3{
+			background-color: purple;
+		}
+		.badge-status-4{
+			background-color: var(--danger);
+		}
+		.badge-status-5{
+			background-color: var(--success);
+		}
+		.badge-status-6{
+			background-color: darkkhaki;
+		}
+		.badge-status-7{
+			background-color: var(--success);	
+		}
+		.badge-status-8{
+			background-color: var(--success);		
+		}
+		.badge-status-9{
+			background-color: cornflowerblue;			
+		}
+		.badge-status-10{
+			background-color: cornflowerblue;				
+		}
+	}
+	&.logs-statusdeproprietario{
+		.badge-status-1{
+			background-color: var(--warning);
+		}
+		.badge-status-2{
+			background-color: purple;
+		}
+		.badge-status-3{
+			background-color: #ff7f7f;
+		}
+		.badge-status-4{
+			background-color: var(--success);	
+		}
+		.badge-status-5{
+			background-color: cornflowerblue;		
+		}
+		.badge-status-6{
+			background-color: var(--danger);
+		}
+	}
+	&.logs-statusdetelefonedeproprietario{
+		.badge-status-1{
+			background-color: var(--success);	
+		}
+		.badge-status-2{
+			background-color: var(--danger);
+		}
+		.badge-status-3{
+			background-color: #ff7f7f;
+		}
+		.badge-status-4{
+			background-color: purple;
+		}
+		.badge-status-5{
+			background-color: goldenrod;	
+		}
+		.badge-status-6{
+			background-color: cornflowerblue;		
+		}
+		.badge-status-7{
+			background-color: var(--danger);
+		}
+		.badge-status-8{
+			background-color: var(--danger);
+		}
+	}
+}
+.c-grid-agendamento{
+	.badge {
+		text-transform: uppercase;
+		width: 110px;
+		font-size: .65rem;
+	}
+	.badge-status-0{
+		background-color: var(--danger);
+	}
+	.badge-status-1{
+		background-color: purple;
+	}
+	.badge-status-3{
+		background-color: var(--danger);
+	}
+}
+.disabled{
+	pointer-events: none !important;
+}
+.riscado{
+	@Riscado();
+}
+.datapicker-card{
+	width: 290px;
+
+	}@Riscado: {
+
+		text-decoration: line-through;
+		font-style: italic;
+		opacity: 0.5;
+
+	};
+	.c-info-snippet{
+		.info-snippet-caption{
+			margin-bottom: var(--spacer-1);
+		}
+
+	}
+	.c-contato-info{
+		.telefone{
+			border: 1px solid var(--border-color);
+			margin-right: var(--spacer-2);
+			padding: var(--spacer-2);
+			border-radius: var(--border-radius);
+		}
+	}
+
+
+
+	.c-contato-info{
+		.badge{
+			text-transform: uppercase;
+		}
+		.badge-hist-status-4{
+			background-color: var(--success);
+		}
+		.badge-hist-status-2{
+			background-color: var(--danger);
+		}
+		.badge-hist-status-6{
+			background-color: var(--warning);
+		}
+		.badge-hist-status-7{
+			background-color: var(--primary);
+		}
+	}
+
+	.conv-concluida{
+
+		.c-contato-info{
+			.telefone{
+				span{
+					@Riscado();	
+				}
+				.action-button{
+					color: var(--disabled) !important;
+					pointer-events: none !important;
+				}
+				.action-buttons{
+					display: none;
+				}
+			}
+
+			.card-footer{
+				display: none;
+			}
+		}
+
+	}
+	.c-info-snippet{
+		.badge{
+			text-transform: uppercase;
+			font-size: .65rem;
+			width: 180px;
+		}
+		.badge-status-1{
+			background-color: var(--warning);
+		}
+	.badge-status-2{  //Agendado
+		background-color: purple;
+	}
+	.badge-status-3{ //Não Localizado
+		background-color: var(--danger);
+	}
+	.badge-status-4{//Recall Efetuado (Interno)
+		background-color: var(--success);
+	}
+	.badge-status-5 { //Recall Efetuado (Externo)
+		background-color: darkkhaki;
+	}
+	.badge-status-6{ //Ignorado
+		background-color: var(--success);	
+	}
+	.badge-status-7{ //Fora Circulação
+		background-color: var(--success);		
+	}
+	.badge-status-50{ //Prop Atualizado
+		background-color: var(--success);			
+	}
+}
+
+.c-grid-historico{
+	td{
+		padding-top: var(--spacer-1);
+		padding-bottom: var(--spacer-1);
+		&:nth-child(1){
+			width: 180px;
+		}
+		&:nth-child(2){
+			width: 180px;
+			text-align: center;
+		}
+	}
+	.badge {
+		text-transform: uppercase;
+		font-size: .65rem;
+		width: 180px;
+	}
+
+	.badge-status-0{
+		background-color: var(--gray-500);
+	}
+
+	&.logs-statusdeveiculo{
+		.badge-status-1{
+			background-color: var(--warning);
+		}
+		.badge-status-2{
+			background-color: var(--primary);
+		}
+		.badge-status-3{
+			background-color: purple;
+		}
+		.badge-status-4{
+			background-color: var(--danger);
+		}
+		.badge-status-5{
+			background-color: var(--success);
+		}
+		.badge-status-6{
+			background-color: darkkhaki;
+		}
+		.badge-status-7{
+			background-color: var(--success);	
+		}
+		.badge-status-8{
+			background-color: var(--success);		
+		}
+		.badge-status-9{
+			background-color: cornflowerblue;			
+		}
+		.badge-status-10{
+			background-color: cornflowerblue;				
+		}
+	}
+	&.logs-statusdeproprietario{
+		.badge-status-1{
+			background-color: var(--warning);
+		}
+		.badge-status-2{
+			background-color: purple;
+		}
+		.badge-status-3{
+			background-color: #ff7f7f;
+		}
+		.badge-status-4{
+			background-color: var(--success);	
+		}
+		.badge-status-5{
+			background-color: cornflowerblue;		
+		}
+		.badge-status-6{
+			background-color: var(--danger);
+		}
+		.badge-status-7{
+			background-color: dimgray;
+		}
+	}
+	&.logs-statusdetelefonedeproprietario{
+		.badge-status-1{
+			background-color: var(--success);	
+		}
+		.badge-status-2{
+			background-color: var(--danger);
+		}
+		.badge-status-3{
+			background-color: #ff7f7f;
+		}
+		.badge-status-4{
+			background-color: purple;
+		}
+		.badge-status-5{
+			background-color: goldenrod;	
+		}
+		.badge-status-6{
+			background-color: cornflowerblue;		
+		}
+		.badge-status-7{
+			background-color: var(--danger);
+		}
+		.badge-status-8{
+			background-color: var(--danger);
+		}
+	}
+}
+.c-grid-agendamento{
+	.badge {
+		text-transform: uppercase;
+		width: 110px;
+		font-size: .65rem;
+	}
+	.badge-status-0{
+		background-color: var(--danger);
+	}
+	.badge-status-1{
+		background-color: purple;
+	}
+	.badge-status-2{
+		background-color: var(--success);
+	}
+	td{
+		&:last-child{
+			justify-content: flex-end;
+		}
+	}
+}
+.disabled{
+	pointer-events: none !important;
+}
+.riscado{
+	@Riscado();
+}
+.datapicker-card{
+	width: 290px;
+}

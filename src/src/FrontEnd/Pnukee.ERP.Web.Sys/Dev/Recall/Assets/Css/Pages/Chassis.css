@@ -1,0 +1,145 @@
+.row-concluida td {
+  text-decoration: line-through;
+  font-style: italic;
+  color: var(--gray-400);
+}
+.row-concluida td .badge {
+  text-decoration: none;
+  font-style: normal;
+}
+.row-concluida:hover td {
+  text-decoration: none;
+  font-style: normal;
+}
+.info-pnl {
+  display: flex;
+  flex-wrap: wrap;
+}
+.info-pnl .info-pnl-row {
+  display: flex;
+  width: 100%;
+}
+.info-pnl .row-1 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.info-pnl .row-1 .row-1-col-2 {
+  display: flex;
+}
+.info-pnl .row-2 > .card {
+  margin: 0 var(--spacer);
+}
+.info-pnl .info-pnl-item {
+  margin: var(--spacer);
+}
+.info-pnl .info-pnl-item > span {
+  display: block;
+}
+.info-pnl .badges-status {
+  display: flex;
+  justify-content: space-between;
+  text-transform: uppercase;
+}
+.info-pnl .badges-status .badge-status-wrap small {
+  font-style: italic;
+}
+.info-pnl .badges-status .badge-status-wrap .bg-st-1 {
+  background-color: var(--primary);
+}
+.info-pnl .badges-status .badge-status-wrap .bg-st-2 {
+  background-color: var(--warning);
+}
+.info-pnl .badges-status .badge-status-wrap .bg-st-3 {
+  background-color: purple;
+}
+.info-pnl .badges-status .badge-status-wrap .bg-st-4 {
+  background-color: teal;
+}
+.info-pnl .badges-status .badge-status-wrap > span:first-child {
+  display: inline-block;
+  margin-right: var(--spacer-2);
+}
+.grid-all .badge {
+  text-transform: uppercase;
+  width: 110px;
+}
+.c-grid-veiculos .accordion {
+  --accordion-btn-padding-x: 0;
+  --accordion-btn-padding-y: 0;
+}
+.c-grid-veiculos .badge:not(.rounded-pill) {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  width: 190px;
+}
+.c-grid-veiculos .badge.rounded-pill {
+  -webkit-transform: scale(0.7);
+          transform: scale(0.7);
+}
+.c-grid-veiculos .badge.badge-interno {
+  width: auto;
+  margin-left: 2em;
+  font-size: 0.5rem;
+}
+.c-grid-veiculos .badge-status-my {
+  background-color: var(--primary);
+}
+.c-grid-veiculos .badge-status-0 {
+  background-color: var(--primary);
+}
+.c-grid-veiculos .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-grid-veiculos .badge-status-2 {
+  background-color: purple;
+}
+.c-grid-veiculos .badge-status-3 {
+  background-color: var(--danger);
+}
+.c-grid-veiculos .badge-status-4 {
+  background-color: var(--success);
+}
+.c-grid-veiculos .badge-status-5 {
+  background-color: darkkhaki;
+}
+.c-grid-veiculos .badge-status-6 {
+  background-color: var(--danger);
+}
+.c-grid-veiculos .badge-status-7 {
+  background-color: var(--danger);
+}
+.c-grid-veiculos .badge-status-50 {
+  background-color: var(--success);
+}
+.c-grid-veiculos .badge-row {
+  text-align: center;
+  width: 150px;
+}
+.c-grid-veiculos .td-data {
+  width: 170px;
+}
+.c-grid-veiculos .td-action {
+  --meio-spaco: calc(var(--spacer) / 10);
+  width: 50px;
+  padding-right: calc(var(--spacer) + var(--meio-spaco));
+}
+.c-grid-veiculos .td-operador {
+  width: 180px;
+}
+.c-grid-veiculos .td-loc {
+  width: 400px;
+  text-align: center;
+}
+.c-grid-veiculos .tr-my table tr:first-child td {
+  border-top: 5px double var(--gray-400);
+}
+.c-grid-veiculos .tr-my table:first-child tr:first-child td {
+  border-top: none;
+}
+.c-grid-veiculos .tr-my table:last-child {
+  margin-bottom: 0;
+}
+.pb-progresso {
+  height: 20px;
+}

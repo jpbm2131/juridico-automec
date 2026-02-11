@@ -1,0 +1,140 @@
+﻿@page "/recall/admin/cadastrar"
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.CadastroModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="#Recall/Cadastro Css" />
+    <bundle name="#Recall/Cadastro JS" />
+}
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+
+<div id="vForm">
+    <div class="card">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Dados Principais do Recall</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="collapse show">
+            <div class="card-body">
+
+                <formtextitem form-id="txtMotivo" required="true" col-label-quant="2-2" placeholder="Informe o motivo do Recall" caption="Motivo:"></formtextitem>
+
+                <div class="row">
+                    <div class="col-6">
+                        <formtextitem form-id="txtCodigo" required="true" col-label-quant="4" placeholder="Código do Recall" caption="Código:"></formtextitem>
+                    </div>
+                    <div class="col-6">
+                        <FormDataItem form-id="txtData" max="@DateTime.Now" required="true" col-label-quant="4" placeholder="Data do Informativo" caption="Data do Informativo:"></FormDataItem>
+                    </div>
+
+                </div>
+                <div class="row">
+                    <div class="col-6">
+                        <formtextitem form-id="txtValor" required="true" col-label-quant="4" placeholder="Valor do Recall" caption="Valor do Recall:"></formtextitem>
+                    </div>
+                    <div class="col-6">
+                        <formtextitem form-id="txtBonus" col-label-quant="4" placeholder="Informe o valor do bonus (Opcional)" caption="Valor de Bônus:"></formtextitem>
+                    </div>
+                </div>
+                <formswitch col-label-quant="2-2" form-id="chkInativo" caption="Inativo:"></formswitch>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" id="descconvocacao">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Instruções de Convocação</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="collapse show">
+            <div class="card-body">
+                <p class="mb-1">Descreva as instruções que serão passadas ao cliente no ato da convocação.</p>
+
+                <form action="#">
+                    <div class="mb-3">
+                        <textarea class="form-control js-ckEditor" id="txtInstrucoesConvocacao" placeholder="Entre com a descrição técnica de aplicação do Recall"></textarea>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="card" id="desctecnica">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Instruções Técnicas</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="collapse show">
+            <div class="card-body">
+                <p class="mb-1">Descreva as instruções técnicas de aplicação do Recall.</p>
+                <p class="mb-3">Estas instruções não serão exibidas na interface de comunicação de convocação do Recall.</p>
+
+                <form action="#">
+                    <div class="mb-3">
+                        <textarea class="form-control js-ckEditor" id="txtInstrucoesTecnicas" placeholder="Entre com a descrição de convocação do Recall"></textarea>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Arquivos do Recall</h6>
+            <div class="d-inline-flex ms-auto">
+                <webcontrol webcontrol="@Model.ProgressEspaco" class="me-3" />
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="collapse show">
+            <div class="card-body">
+                <dropzone id="DropZone" mode="IMPERATIVO" />
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Informações Adicionais</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div>
+            <div class="card-body">
+                <formtextarea form-id="txtObs" text-area-rows="7" caption="Observações:" col-label-quant="2"></formtextarea>
+            </div>
+        </div>
+    </div>
+
+    <div class="card text-end">
+        <div class="card-body">
+            <laddabutton cor-class="btn-primary" caption="Criar Recall" icon-class="fa-solid fa-floppy-disk" tamanho-class="btn-sm" id="btnSalvar"></laddabutton>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,220 @@
+﻿@page "/recall/veiculo/{VeiculoID:int?}"
+@using Pnukee.ERP.Web.Sys.Dev.Recall.Models
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.VeiculoModel
+@{
+    var ConcluidoCss = string.Empty;
+}
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <webcontrol webcontrol="@Model.PageScript" />
+    <!-- CSS Pagina-->
+    <bundle name="#Recall/Chassi Css" />
+    <bundle name="#Recall/Chassi JS" />
+}
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+
+@if (!Model.Dados.ConvocacaoIniciada)
+{
+    <!-- Apresentação da Convocação -->
+    <div class="card">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-regular fa-circle-info me-2"></i> Instruções da Convocação</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <p>Ao entrar em contato proceda da seguinte forma:</p>
+            <div class="border p-4 instrucoes-view">
+                @Html.Raw(Model.Dados.Recall.InstrucoesConvocacaoHtml)
+            </div>
+
+            <div class="text-end mt-4">
+
+                <laddabutton caption="Iniciar Convocação" icon-class="fa-sharp fa-regular fa-megaphone" id="BtnInitConvocacao" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+} else
+{
+    <!-- #region Card Instruções -->
+    <div class="card">
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-regular fa-circle-info me-2"></i> Instruções da Convocação</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+        <div class="collapse">
+            <div class="card-body">
+                <p>Ao entrar em contato proceda da seguinte forma:</p>
+                <div class="border p-4 instrucoes-view">
+                    @Html.Raw(Model.Dados.Recall.InstrucoesConvocacaoHtml)
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- #endregion -->
+    <!-- #region Card Detalhes -->
+    <div class="card">
+
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-regular fa-circle-info me-2"></i> Detalhes</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="collapse show">
+            <div class="card-body panel-container d-flex">
+                <div class="row w-100 flex-xl-nowrap d-flex justify-content-around">
+                    <div class="col-12 col-xl-4">
+                        <div class="card mb-0">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    Veículo
+                                </h6>
+                            </div>
+                            <div class="card-body snippet-container d-flex justify-content-around">
+                                <infosnippet cssclass="me-2" caption="Chassi:" texto="@Model.Dados.Veiculo.Chassi.ToUpperInvariant()" icon-class="fa-light fa-engine" />
+                                <infosnippet cssclass="me-2" caption="Placa:" texto="@Model.Dados.Veiculo.Placa" icon-class="fa-light fa-car" />
+                                <infosnippet cssclass="me-2" caption="Modelo:" texto="@Model.Dados.Veiculo.Modelo" icon-class="fa-light fa-car" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-xl-8">
+                        <div class="card">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    Situação da Convocação
+                                </h6>
+                            </div>
+                            <div class="card-body snippet-container d-flex justify-content-around">
+                                <div class="c-info-snippet v-info-snippet me-2">
+                                    <div class="info-snippet-caption fw-semibold">
+                                        <i class="fa-light fa-shoe-prints me-2"></i> Situação Atual
+                                    </div>
+                                    <div class="text-center">
+                                        @{
+                                            var BadgeColor = "badge-status-" + Convert.ToInt32(Model.Dados.Convocacao.Status);
+                                        }
+                                        <span class="badge @BadgeColor">@Model.Dados.Convocacao.Status.ToNome()</span>
+                                    </div>
+
+                                </div>
+                                <infosnippet cssclass="me-2" caption="Iniciado em:" texto="@Model.Dados.Convocacao.DataInicio.ToString("g")" icon-class="fa-light fa-play" />
+                                @{
+                                    // var DataFimStr = (Model.Convocacao.Fim.isNullDate()) ? "-" : Model.Convocacao.Fim.ToString("g");
+                                    var DataFimStr = (!Model.Dados.Convocacao.DataFim.isNullDate()) ? Model.Dados.Convocacao.DataFim.ToString("g") : "-";
+                                }
+                                <infosnippet cssclass="me-2" caption="Finalizado em:" texto="@DataFimStr" icon-class="fa-light fa-flag-checkered" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <webcontrol webcontrol="@Model.GridLogsVeiculo" />
+        </div>
+    </div>
+    <!-- #endregion -->
+
+    <div class="card">
+
+        <div class="card-header d-flex align-items-center">
+            <h6 class="mb-0"><i class="fa-regular fa-address-book me-2"></i> Contatos</h6>
+            <div class="d-inline-flex ms-auto">
+                <a class="text-body" data-card-action="collapse">
+                    <i class="ph-caret-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="collapse show">
+            <div class="card-body js-contatos-container">
+
+                @foreach (var ContatoWebControl in Model.ContatosControls)
+                {
+                    <webcontrol webcontrol="@ContatoWebControl" />
+                }
+
+            </div>
+        </div>
+    </div>
+
+
+    @if (Model.Dados.Agendamentos.SafeCount() > 0)
+    {
+        <div class="card">
+            <div class="card-header d-flex align-items-center">
+                <h6 class="mb-0"><i class="fa-regular fa-clock me-2"></i> Agendamentos</h6>
+                <div class="d-inline-flex ms-auto">
+                    <a class="text-body" data-card-action="collapse">
+                        <i class="ph-caret-down"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collapse show">
+                <webcontrol webcontrol="@Model.GridAgendamento" />
+            </div>
+
+        </div>
+    }
+
+    @if (Model.Dados.ConvocacaoConcluida)
+    {
+        <div class="card">
+            <div class="card-header d-flex align-items-center">
+                <h6 class="mb-0"><i class="fa-regular fa-bullseye-pointer me-2"></i> Resultado</h6>
+                <div class="d-inline-flex ms-auto">
+                    <a class="text-body" data-card-action="collapse">
+                        <i class="ph-caret-down"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collapse show">
+
+                <div class="card-body">
+                    <div class="card" id="CardObs">
+                        <div class="card-header d-flex align-items-center">
+                            <h6 class="mb-0"><i class="fa-regular fa-note me-2"></i> Observações</h6>
+                        </div>
+                        <div class="card-body">
+                            <formtextarea required="true" text-area-rows="5" col-label-quant="1-2" form-id="txtConvInfo" placeholder="Insira informações pertinentes a esta convocação" caption="Observação:" />
+                            <div class="text-end">
+                                <laddabutton caption="Adicionar Observação" id="btnAddObs" tamanho-class="btn-sm" cor-class="btn-primary" icon-class="far fa-plus" />
+                            </div>
+
+                        </div>
+                        <webcontrol webcontrol="Model.GridObs" />
+                    </div>
+                    <div class="text-center">
+
+                        <laddabutton caption="Gerar Relatório da Convocação" id="BtnReport" tamanho-class="btn-sm" cor-class="btn-primary" icon-class="fa-sharp fa-regular fa-file-chart-pie" />
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    }
+}

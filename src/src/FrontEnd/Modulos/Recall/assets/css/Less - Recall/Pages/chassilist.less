@@ -1,0 +1,66 @@
+.row-concluida{
+	td{
+		text-decoration: line-through;
+		font-style: italic;
+		color: var(--gray-400);
+		.badge{
+			text-decoration: none;
+			font-style: normal;
+		}
+
+	}
+	&:hover{
+		td{
+			text-decoration: none;
+			font-style: normal;
+		}
+	}
+}
+.info-pnl{
+	display: flex;
+	flex-wrap: wrap;
+	.info-pnl-row{
+		display: flex;
+		width: 100%;
+	}
+	.row-1{
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		.row-1-col-2{
+			display: flex;
+		}
+	}
+	.row-2{
+		&>.card{
+			margin: 0 var(--spacer);
+		}
+	}
+	.info-pnl-item{
+		margin: var(--spacer);
+		&>span{
+			display: block;
+		}
+	}
+	.badges-status{
+		display: flex;
+		justify-content: space-between;
+		.badge-status-wrap{
+			>span{
+				&:first-child{
+					display: inline-block;
+					margin-right: var(--spacer-2);
+				}
+			}
+		}
+	}
+}
+
+.grid-all{
+
+	.badge{
+		text-transform: uppercase;
+		width: 110px;
+	}
+
+}

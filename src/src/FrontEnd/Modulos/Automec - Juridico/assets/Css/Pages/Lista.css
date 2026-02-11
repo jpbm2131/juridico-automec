@@ -1,0 +1,40 @@
+.btn-mini {
+  padding: 0 5px;
+}
+.tr-filter th {
+  padding: 5px;
+}
+.tr-filter th input {
+  width: 100%;
+}
+.td-proc:hover {
+  text-decoration: underline;
+  color: #9900ff;
+  cursor: default;
+}
+.tbl-main > tbody > tr td {
+  cursor: pointer;
+}
+.tbl-main > tbody > tr:hover {
+  background-color: var(--gray-300);
+}
+.tbl-main .detail-row > td {
+  padding: 0;
+  border: none;
+}
+.tbl-main .detail-row > td div {
+  display: none;
+  padding: var(--spacer);
+}
+.tbl-main .row-selected > td,
+.tbl-main .detail-row > td {
+  pointer-events: none;
+  background-color: var(--gray-200);
+}
+.tbl-main .row-selected > td:first-child,
+.tbl-main .detail-row > td:first-child {
+  pointer-events: all;
+}
+.badge {
+  font-size: 0.7rem;
+}

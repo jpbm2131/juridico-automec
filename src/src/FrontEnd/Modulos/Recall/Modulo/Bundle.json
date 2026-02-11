@@ -1,0 +1,75 @@
+[
+    {
+        "nome": "Recall/Recalls CSS",
+        "outputFileName": "assets/bundles/css/erp.css",
+        "inputFiles": [
+            "/assets/css/pages/recalls.css"
+        ]
+    },
+    {
+        "nome": "Recall/Recalls JS",
+        "outputFileName": "assets/bundles/scripts/erp.js",
+        "inputFiles": [
+            "/assets/scripts/pages/recalls/recalls.js"
+        ]
+    },
+    {
+        "nome": "Recall/Cadastro CSS",
+        "outputFileName": "assets/bundles/css/erp.css",
+        "inputFiles": [
+            "/assets/css/pages/recalls.css"
+        ]
+    },
+    {
+        "nome": "Recall/Cadastro JS",
+        "outputFileName": "assets/bundles/scripts/erp.js",
+        "inputFiles": [
+            "~/assets/plugins/ckeditor5/translations/pt-br.min.js",
+            "~/assets/plugins/ckeditor5/ckeditor.min.js",
+            "/assets/scripts/pages/cadastro/cadastro.js"
+        ]
+    },
+    {
+        "nome": "Recall/Operacional Css",
+        "outputFileName": "assets/bundles/css/recall-operacional.css",
+        "inputFiles": [
+            "/assets/css/pages/operacional.css"
+        ]
+    },
+    {
+        "nome": "Recall/Operacional JS",
+        "outputFileName": "assets/bundles/scripts/recall-operacional.js",
+        "inputFiles": [
+            "/assets/scripts/pages/Operacional/RecallList.js"
+        ]
+    },
+    {
+        "nome": "Recall/chassiList Css",
+        "outputFileName": "assets/bundles/css/recall-operacional.css",
+        "inputFiles": [
+            "/assets/css/pages/chassilist.css"
+        ]
+    },
+    {
+        "nome": "Recall/chassiList JS",
+        "outputFileName": "assets/bundles/scripts/recall-operacional.js",
+        "inputFiles": [
+            "/assets/scripts/pages/chassilist/chassilist.js"
+        ]
+    },
+    {
+        "nome": "Recall/Processo Css",
+        "outputFileName": "assets/bundles/css/recall-operacional.css",
+        "inputFiles": [
+            "~/assets/css/controles/InfoSnippet.css",
+            "/assets/css/pages/processo.css"
+        ]
+    },
+    {
+        "nome": "Recall/Processo JS",
+        "outputFileName": "assets/bundles/scripts/recall-operacional.js",
+        "inputFiles": [
+            "/assets/scripts/pages/chassilist.js"
+        ]
+    }
+]

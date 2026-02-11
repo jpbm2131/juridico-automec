@@ -1,0 +1,46 @@
+[
+    {
+        "caption": "Operacional",
+        "icone": null,
+        "inicioDeGrupo": false,
+        "link": "",
+        "permissoes": null,
+        "id": "7ff1b633-6b66-4bfe-a461-34d3c6ea6b56",
+        "subMenus": [
+            {
+                "caption": "Jurídico",
+                "icone": "fa-light fa-scale-balanced",
+                "inicioDeGrupo": false,
+                "link": null,
+                "permissoes": null,
+                "id": "72df93b7-8847-4c07-84ad-6f8fbc302696",
+                "subMenus": [
+                    {
+                        "caption": "Cadastrar Processo",
+                        "icone": "fa-light fa-books-medical",
+                        "inicioDeGrupo": false,
+                        "link": "/juridico/addprocesso",
+                        "permissoes": "juridico-cadastrar-processo",
+                        "id": "616fb5f0-406b-4985-bb3e-5752c534fef6"
+                    },
+                    {
+                        "caption": "Consultar Processo",
+                        "icone": "fa-light fa-books",
+                        "inicioDeGrupo": false,
+                        "link": "/juridico/",
+                        "permissoes": "juridico-listar-processos",
+                        "id": "374fd477-79d0-4865-b436-19a0373fb7b6"
+                    },
+                    {
+                        "caption": "Operadores",
+                        "icone": "fa-light fa-users",
+                        "inicioDeGrupo": true,
+                        "link": "/juridico/operadores",
+                        "permissoes": "juridico-mgr-operadores",
+                        "id": "59b41d30-7ca7-4493-98c1-084ac2bc3c18"
+                    }
+                ]
+            }
+        ]
+    }
+]

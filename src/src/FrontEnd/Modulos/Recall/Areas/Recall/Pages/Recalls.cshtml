@@ -1,0 +1,17 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Recall.Areas.Recall.Pages.RecallsModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Recall/Recalls CSS" />
+    <bundle name="Recall/Recalls JS" />
+}
+@section PageHeader{
+    <WebControl webcontrol="@Model.Html.Header"></WebControl>
+}
+@section PageFooter{
+    Footer
+}
+<WebControl webcontrol="@Model.CardGrid"></WebControl>

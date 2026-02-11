@@ -1,0 +1,202 @@
+[
+    {
+        "nome": "Essencial CSS",
+        "outputFileName": "assets/bundles/css/erp.css",
+        "inputFiles": [
+            "/assets/css/icons/fontawesome.css",
+            "/assets/css/icons/icomoon/styles.min.css",
+            "/assets/css/icons/phosphor/styles.min.css",
+            "/assets/css/plugins/ladda/ladda-themeless.min.css",
+            "/assets/css/plugins/ladda/ladda-overrides.css",
+            "/assets/css/plugins/IziModal/izimodal.min.css",
+            "/assets/css/plugins/IziToast/izitoast.min.css",
+            "/assets/css/plugins/IziToast/iziConfirm.css",
+            "/assets/css/plugins/Switchery/switchery.min.css",
+            "/assets/css/master/all.min.css",
+            "/assets/plugins/waitme/waitme.min.css",
+            "/assets/css/pages/master.css"
+        ]
+    },
+    {
+        "nome": "Essencial JS",
+        "outputFileName": "assets/bundles/scripts/erp.js",
+        "inputFiles": [
+            "/assets/plugins/sentry/bundle.tracing.replay.min.js",
+            "/assets/scripts/SignalR/signalr.js",
+            "/assets/scripts/Extends.js",
+            "/assets/scripts/Componentes/DataBinder.js",
+            "/assets/scripts/jquery-3.6.0.min.js",
+            "/assets/plugins/waitme/waitme.min.js",
+            "/assets/plugins/IMask/imask.min.js",
+            "/assets/scripts/JSCore.js",
+            "/assets/scripts/limitless.js",
+            "/assets/scripts/Master/SignalRManager.js",
+            "/assets/scripts/Master/ChatMonitor.js",
+            "/assets/scripts/Master/ActivityMonitor.js",
+            "/assets/scripts/Master/MenuManager.js",
+            "/assets/scripts/Bootstrap/bootstrap.bundle.min.js",
+            "/assets/scripts/Templates/GeraisTemplates.js",
+            "/assets/scripts/Dependencias/JQValidator/Validador.js",
+            "/assets/scripts/Dependencias/Ladda/spin.min.js",
+            "/assets/scripts/Dependencias/Ladda/ladda.js",
+            "/assets/scripts/Dependencias/IziModal/izimodal.min.js",
+            "/assets/scripts/Dependencias/IziToast/izitoast.min.js",
+            "/assets/scripts/Dependencias/select2/select2.min.js",
+            "/assets/scripts/Dependencias/select2/i18n/pt-BR.js",
+            "/assets/scripts/Dependencias/Switchery/switchery.min.js",
+            "/assets/scripts/master/master.js"
+        ]
+    },
+    {
+        "nome": "Index CSS",
+        "outputFileName": "assets/bundles/css/index.css",
+        "inputFiles": [
+            "/assets/css/pages/index.css"
+        ]
+    },
+    {
+        "nome": "Index JS",
+        "outputFileName": "assets/bundles/scripts/index.js",
+        "inputFiles": [
+            "/assets/scripts/pages/index/searchcontrol.js"
+        ]
+    },
+    {
+        "nome": "Login CSS",
+        "outputFileName": "assets/bundles/css/login.css",
+        "inputFiles": [
+            "/assets/css/pages/login.css"
+        ]
+    },
+    {
+        "nome": "Login JS",
+        "outputFileName": "assets/bundles/scripts/login.js",
+        "inputFiles": [
+            "/assets/scripts/pages/login/login.js"
+        ]
+    },
+    {
+        "nome": "DefSenha JS",
+        "outputFileName": "assets/bundles/scripts/RedefinirSenha.js",
+        "inputFiles": [
+            "/assets/scripts/pages/defsenha/RedefinirSenha.js",
+            "/assets/scripts/pages/defsenha/SenhaValidator.js"
+        ]
+    },
+    {
+        "nome": "System/Menu Maker CSS",
+        "outputFileName": "assets/bundles/css/MenuMaker.css",
+        "inputFiles": [
+            "/assets/css/pages/menumaker.css"
+        ]
+    },
+    {
+        "nome": "System/Menu Maker JS",
+        "outputFileName": "assets/bundles/scripts/menumaker.js",
+        "inputFiles": [
+            "/assets/plugins/jquery.fancytree/jquery.fancytree-all-deps.js",
+            "/assets/plugins/jquery.fancytree/jquery.fancytree.grid.js",
+            "/assets/plugins/jquery.fancytree/jquery.fancytree.ariagrid.js",
+            "/assets/plugins/tokenfield/tokenfield.min.js",
+            "/assets/scripts/pages/system/menumaker/Templates.js",
+            "/assets/scripts/pages/system/menumaker/menumaker.js"
+        ]
+    },
+    //############### TEMPORARIOS
+    {
+        "nome": "#Recall/Cadastro Css",
+        "outputFileName": "assets/bundles/css/recall-cadastro.css",
+        "inputFiles": [
+            "~/assets/css/Componentes/dropzone.css",
+            "#/assets/recall/assets/css/pages/cadastro.css"
+        ]
+    },
+    {
+        "nome": "#Recall/Cadastro JS",
+        "outputFileName": "assets/bundles/scripts/recall-cadastro.js",
+        "inputFiles": [
+            "~/assets/plugins/DropZone/dropzone-min.js",
+            "~/assets/scripts/Componentes/FileManager.js",
+            "~/assets/plugins/ckeditor5/ckeditor.js",
+            "~/assets/scripts/componentes/CKEditorUploadAdapter.js",
+            "#/assets/recall/assets/scripts/pages/cadastro/cadastro.js",
+            "#/assets/recall/assets/scripts/Templates/Recall.js"
+        ]
+    },
+    {
+        "nome": "#Recall/Admin/Recall Css",
+        "outputFileName": "assets/bundles/css/recall-cadastro.css",
+        "inputFiles": [
+            "~/assets/plugins/spectrum/spectrum.min.css",
+            "~/assets/css/Componentes/LoaderBar.css",
+            "~/assets/css/Componentes/tagcolorpicker.css",
+            "~/assets/css/Componentes/dropzone.css",
+            "#/assets/recall/assets/css/pages/recall.css"
+        ]
+    },
+    {
+        "nome": "#Recall/Admin/Recall JS",
+        "outputFileName": "assets/bundles/scripts/recall-cadastro.js",
+        "inputFiles": [
+            "~/assets/plugins/DropZone/dropzone-min.js",
+            "~/assets/scripts/Componentes/FileManager.js",
+            "~/assets/plugins/ckeditor5/ckeditor.js",
+            "~/assets/scripts/componentes/CKEditorUploadAdapter.js",
+            "#/assets/recall/assets/scripts/comps/TiposComp.js",
+            "#/assets/recall/assets/scripts/pages/recall/ListaChart.js",
+            "#/assets/recall/assets/scripts/pages/recall/TabCadastro.js",
+            "#/assets/recall/assets/scripts/pages/recall/TabArquivos.js",
+            "#/assets/recall/assets/scripts/pages/recall/TabLista.js",
+            "#/assets/recall/assets/scripts/pages/recall/recall.js",
+            "#/assets/recall/assets/scripts/Templates/Recall.js"
+        ]
+    },
+    {
+        "nome": "#Recall/Chassis Css",
+        "outputFileName": "assets/bundles/css/chassis.css",
+        "inputFiles": [
+            "~/assets/css/Componentes/ProgressBar.css",
+            "#/assets/recall/assets/css/pages/chassis.css"
+        ]
+    },
+    {
+        "nome": "#Recall/Chassi Css",
+        "outputFileName": "assets/bundles/css/chassi.css",
+        "inputFiles": [
+            "#/assets/recall/assets/css/pages/chassi.css"
+        ]
+    },
+    {
+        "nome": "#Recall/Chassi JS",
+        "outputFileName": "assets/bundles/css/recall-chassi.js",
+        "inputFiles": [
+            "~/assets/plugins/VanillaDataPicker/js/datepicker.js",
+            "~/assets/plugins/VanillaDataPicker/js/locales/pt-BR.js",
+            "%#/assets/recall/assets/scripts/pages/chassi/chassi.js"
+        ]
+    },
+    {
+        "nome": "#Recall/Operadores Css",
+        "outputFileName": "assets/bundles/css/recall-operadores.css",
+        "inputFiles": [
+            "~/assets/css/Componentes/permissoes.css",
+            "#/assets/recall/assets/css/pages/operadores.css"
+        ]
+    },
+    {
+        "nome": "#Recall/Operadores JS",
+        "outputFileName": "assets/bundles/scripts/recall-operadores.js",
+        "inputFiles": [
+            "~/assets/scripts/componentes/validadores/UserUnicoValidator.js",
+            "%#/assets/recall/assets/scripts/templates/operadores.js",
+            "%#/assets/recall/assets/scripts/pages/operadores/operadores.js"
+        ]
+    },
+    {
+        "nome": "#Recall/Consulta Css",
+        "outputFileName": "assets/bundles/css/recall-consulta.css",
+        "inputFiles": [
+            "#/assets/recall/assets/css/pages/consulta.css"
+        ]
+    }
+]

@@ -1,0 +1,126 @@
+.tipos .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.tipos .modal-wrap > .card-footer {
+  padding: 0;
+}
+.tipos .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.tipos .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.tipos .tipos-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.tipos .tipos-empty i {
+  font-size: 3rem;
+}
+.tipos table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.tipos table td.td-actions {
+  width: 145px;
+}
+.tipos table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.tipos .card-footer table .td-actions {
+  text-align: right;
+}
+.tipos .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.tipos .td-tipo:has(input) {
+  padding-right: 0;
+}
+.badge {
+  font-size: 0.65em;
+}
+.content > .card {
+  min-height: 100%;
+}
+#TabEnvioLista .tbl-estatisticas .bloco-comparacao-wrap > div {
+  margin-right: var(--spacer-2);
+  padding-right: var(--spacer-2);
+  border-right: 1px solid var(--border-color);
+}
+#TabEnvioLista .tbl-estatisticas .bloco-comparacao-wrap > div:first-child {
+  min-width: 120px;
+}
+#TabEnvioLista .tbl-estatisticas .bloco-comparacao-wrap > div:last-child {
+  border-right: none;
+}
+#TabEnvioLista .tbl-estatisticas span {
+  display: block;
+  text-align: right;
+}
+#TabEnvioLista .tbl-estatisticas span.span-perc {
+  font-style: italic;
+  font-size: 0.625rem;
+}
+#TabEnvioLista .grid-progress {
+  width: 250px;
+}
+#TabEnvioLista .grid-progress .progress {
+  --progress-bg: var(--gray-400);
+  height: 0.625rem;
+}
+#TabEnvioLista .grid-progress .bg-success {
+  background-color: #05f105 !important;
+}
+#TabEnvioLista .td-cidade-detail .bloco-comparacao-wrap > div:first-child {
+  flex: 1;
+}
+#TabEnvioLista .td-cidade-detail .bloco-comparacao-wrap > div:first-child span {
+  text-align: center !important;
+}
+#TabEnvioLista .td-cidade-detail .bloco-comparacao-wrap > div:first-child span:first-child {
+  font-style: italic;
+  font-size: 0.75em;
+}
+#TabEnvioLista .td-cidade-detail .bloco-comparacao-wrap > div:first-child span:first-child:after {
+  content: " Recalls Confirmados";
+}
+#TabEnvioLista .div-options {
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 1px solid var(--border-color);
+  padding: var(--spacer-2);
+}
+#TabEnvioLista .div-options .col-form-label {
+  white-space: nowrap;
+}
+#TabEnvioLista .tbl-stats-cidades span.span-perc {
+  display: none;
+}
+#TabEnvioLista .tbl-stats-cidades.detalhado span.span-perc {
+  display: block;
+}
+#TabEnvioLista .tbl-stats-cidades td:last-child {
+  padding: 0;
+  text-align: right;
+}
+#TabEnvioLista .tbl-stats-cidades td:last-child .ladda-button .ladda-spinner {
+  text-align: center;
+}
+#TabEnvioLista .tbl-stats-cidades td:last-child .ladda-button .ladda-spinner .lds-ring {
+  text-align: center;
+  width: 26px;
+  height: 26px;
+}
+#TabEnvioLista .tbl-stats-cidades td:last-child .ladda-button .ladda-spinner .lds-ring div {
+  margin: 2px;
+}
+#TabEnvioLista .tbl-stats-cidades td:last-child .badge {
+  display: inline;
+  margin-right: 10px;
+}

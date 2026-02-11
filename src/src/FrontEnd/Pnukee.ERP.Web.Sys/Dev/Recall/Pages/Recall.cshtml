@@ -1,0 +1,432 @@
+﻿@page "/recall/admin/recall/{RecallID:int?}"
+@using Pnukee.ERP.Web.Sys.Dev.Recall.Models
+@model Pnukee.ERP.Web.Sys.Dev.Recall.Pages.RecallModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="#Recall/Admin/Recall Css" />
+    @Html.Raw(Model.ScriptDeChart)
+    <script src="/assets/scripts/Componentes/echarts.min.js"></script>
+    <script src="/assets/recall/assets/scripts/pages/recall/ListaChart.js"></script>
+    <bundle name="#Recall/Admin/Recall JS" />
+}
+
+@Html.Raw(Model.ScriptDePagina)
+
+@section PageHeader{
+    <webcontrol webcontrol="@Model.Html.Header"></webcontrol>
+}
+
+@section PageFooter{
+}
+
+@{
+    var _DropZoneHideCss = string.Empty;
+    var _AreaUploadListaHideCss = string.Empty;
+    var _AreaListaHideCss = string.Empty;
+    var _ErroUploadListaHideCss = string.Empty;
+    var _ProcessandoListaAreaHideCss = string.Empty;
+
+    void EsconderDropZoneLista()
+    {
+        _DropZoneHideCss = "display:none;";
+
+    }
+    void EsconderAreaUploadLista()
+    {
+        _AreaUploadListaHideCss = "display:none;";
+
+    }
+    void EsconderLista()
+    {
+        _AreaListaHideCss = "display:none;";
+    }
+    void EsconderErroUploadLista()
+    {
+        _ErroUploadListaHideCss = "display:none;";
+    }
+    void EsconderLoaderLista()
+    {
+        _ProcessandoListaAreaHideCss = "display:none;";
+    }
+}
+<div class="card">
+    <div class="card-header d-sm-flex pt-sm-0 pb-0">
+        <h6 class="align-self-sm-center mb-sm-0">Dados Do Recall</h6>
+        <div class="ms-sm-auto">
+            <ul class="nav nav-tabs nav-tabs-highlight card-header-tabs mb-0" role="tablist" id="MainTabs">
+
+                @if (Model.PermiteVerDashboar)
+                {
+                    @*                    <li class="nav-item" role="presentation">
+                <a href="#TabDashboard" class="nav-link active" data-bs-toggle="tab" aria-selected="false" tabindex="-1" role="tab">
+                <i class="ph-chart-bar me-2"></i>
+                Painel
+                </a>
+                </li>*@
+                }
+                <li class="nav-item" role="presentation">
+                    <a href="#TabCadastro" class="nav-link nav-link active" data-bs-toggle="tab" aria-selected="true" tabindex="-1" role="tab">
+                        <i class="fa-light fa-input-pipe me-2"></i>
+                        Cadastro
+                    </a>
+                </li>
+                @if (Model.PermiteAcessoLista)
+                {
+                    <li class="nav-item" role="presentation">
+                        <a href="#TabEnvioLista" class="nav-link" data-bs-toggle="tab" aria-selected="false" tabindex="-1" role="tab">
+                            <i class="fa-light fa-table me-2"></i>
+                            Processar Lista
+                        </a>
+                    </li>
+                }
+                @if (Model.PermiteOperarArquivos)
+                {
+                    <li class="nav-item" role="presentation">
+                        <a href="#TabArquivos" class="nav-link" data-bs-toggle="tab" aria-selected="false" tabindex="-1" role="tab">
+                            <i class="fa-light fa-files me-2"></i>
+                            Arquivos
+                        </a>
+                    </li>
+                }
+                @*                <li class="nav-item dropdown" role="presentation">
+                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                <i class="ph-gear"></i>
+                </a>
+
+                <div class="dropdown-menu dropdown-menu-end">
+                <a href="#card-tab3" tabindex="-1" class="dropdown-item" data-bs-toggle="tab" aria-selected="false" role="tab">
+                <i class="ph-user me-2"></i>
+                Profile settings
+                </a>
+                <a href="#card-tab4" tabindex="-1" class="dropdown-item" data-bs-toggle="tab" aria-selected="false" role="tab">
+                <i class="ph-stack me-2"></i>
+                Layout settings
+                </a>
+                </div>
+                </li>*@
+            </ul>
+        </div>
+    </div>
+
+    <div class="card-body tab-content">
+
+        @if (Model.PermiteVerDashboar)
+        {
+            <!-- TAB STATUS -->
+            @*            <div class="tab-pane fade show active" id="TabDashboard" role="tabpanel">
+        This is the third card tab content
+        </div>
+
+        <div class="tab-pane fade" id="card-tab4" role="tabpanel">
+        This is the fourth card tab content
+        </div>*@
+            <!-- /TAB STATUS -->
+        }
+
+        <!-- TAB CADASTRO -->
+        <div class="tab-pane fade show active" id="TabCadastro" role="tabpanel">
+
+            <div id="vForm">
+                <div class="card">
+                    <div class="card-header bg-light d-flex align-items-center">
+                        <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Dados Principais do Recall</h6>
+                        <div class="d-inline-flex ms-auto">
+                            <a class="text-body" data-card-action="collapse">
+                                <i class="ph-caret-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="collapse show">
+                        <div class="card-body">
+
+                            <formtextitem form-id="txtMotivo" value="@Model.Recall.Motivo" required="true" col-label-quant="2-2" placeholder="Informe o motivo do Recall" caption="Motivo:"></formtextitem>
+                            <div class="row">
+                                <div class="col-6">
+                                    <formtextitem form-id="txtCodigo" value="@Model.Recall.Codigo" required="true" col-label-quant="4" placeholder="Código do Recall" caption="Código:"></formtextitem>
+                                </div>
+                                <div class="col-6">
+                                    <FormDataItem form-id="txtData" max="@DateTime.Now" value="@Model.Recall.DataInformativo.ToString("yyyy-MM-dd")" required="true" col-label-quant="4" placeholder="Data do Informativo" caption="Data do Informativo:"></FormDataItem>
+                                </div>
+
+                            </div>
+                            <div class="row">
+                                <div class="col-6">
+                                    <formtextitem form-id="txtValor" value="@Model.ValorRecall" required="true" col-label-quant="4" placeholder="Valor do Recall" caption="Valor do Recall:"></formtextitem>
+                                </div>
+                                <div class="col-6">
+                                    <formtextitem form-id="txtBonus" value="@Model.BonusRecall" col-label-quant="4" placeholder="Informe o valor do bonus (Opcional)" caption="Valor de Bônus:"></formtextitem>
+                                </div>
+                            </div>
+                            <formswitch col-label-quant="2-2" checked="@(!Model.Recall.Ativo)" form-id="chkInativo" caption="Inativo:"></formswitch>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-collapsed" id="descconvocacao">
+                    <div class="card-header bg-light d-flex align-items-center">
+                        <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Instruções de Convocação</h6>
+                        <div class="d-inline-flex ms-auto">
+                            <a class="text-body" data-card-action="collapse">
+                                <i class="ph-caret-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="collapse">
+                        <div class="card-body">
+                            <p class="mb-1">Descreva as instruções que serão passadas ao cliente no ato da convocação.</p>
+
+                            <form action="#">
+                                <div class="mb-3">
+                                    <textarea class="form-control js-ckEditor" id="txtInstrucoesConvocacao" placeholder="Entre com a descrição técnica de aplicação do Recall">
+                                        @Html.Raw(Model.Recall.InstrucoesConvocacaoHtml)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                </textarea>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card card-collapsed" id="desctecnica">
+                    <div class="card-header bg-light d-flex align-items-center">
+                        <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Instruções Técnicas</h6>
+                        <div class="d-inline-flex ms-auto">
+                            <a class="text-body" data-card-action="collapse">
+                                <i class="ph-caret-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="collapse">
+                        <div class="card-body">
+                            <p class="mb-1">Descreva as instruções técnicas de aplicação do Recall.</p>
+                            <p class="mb-3">Estas instruções não serão exibidas na interface de comunicação de convocação do Recall.</p>
+
+                            <form action="#">
+                                <div class="mb-3">
+                                    <textarea class="form-control js-ckEditor" id="txtInstrucoesTecnicas" placeholder="Entre com a descrição de convocação do Recall">
+
+                                        @Html.Raw(Model.Recall.InstrucoesTecnicasHtml)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                </textarea>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-collapsed">
+                    <div class="card-header bg-light d-flex align-items-center">
+                        <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Informações Adicionais</h6>
+                        <div class="d-inline-flex ms-auto">
+                            <a class="text-body" data-card-action="collapse">
+                                <i class="ph-caret-down"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="collapse">
+                        <div class="card-body">
+                            <formtextarea form-id="txtObs" value="@Model.Recall.Observacoes" text-area-rows="7" caption="Observações:" col-label-quant="2"></formtextarea>
+                        </div>
+                    </div>
+
+                </div>
+                @if (Model.PermiteEditar)
+                {
+                    <div class="card text-end">
+                        <div class="card-body bg-light">
+                            <laddabutton cor-class="btn-primary" caption="Salvar Alterações do Recall" icon-class="fa-solid fa-floppy-disk" tamanho-class="btn-sm" id="btnSalvar"></laddabutton>
+                        </div>
+                    </div>
+                }
+            </div>
+
+        </div>
+        <!-- TAB CADASTRO -->
+        @if (Model.PermiteAcessoLista)
+        {
+
+            <!-- TAB LISTA -->
+            <div class="tab-pane fade" id="TabEnvioLista" role="tabpanel">
+
+                @if (Model.ErroDeCargaDeArquivoDeLista)
+                {
+                    EsconderAreaUploadLista();
+                    EsconderLista();
+
+                    <div class="erro-area mt-4">
+
+                        <i class="fa fa-warning"></i>
+                        <p>Ocorreu um erro nos processamento de dados desta aba.</p>
+
+                    </div>
+                } else
+                {
+
+                    switch (@Model.StatusDeLista)
+                    {
+                        case StatusDeListaDeRecall.INDEFINIDA:
+                            EsconderLista();
+                            EsconderLoaderLista();
+                            EsconderErroUploadLista();
+                            break;
+                        case StatusDeListaDeRecall.GERANDO:
+                            EsconderLista();
+                            EsconderDropZoneLista();
+                            EsconderErroUploadLista();
+                            break;
+                        case StatusDeListaDeRecall.GERADA:
+                            EsconderAreaUploadLista();
+                            break;
+                        case StatusDeListaDeRecall.ERRO:
+                            EsconderLista();
+                            EsconderLoaderLista();
+                            EsconderLista();
+                            break;
+                        default:
+                            throw new ArgumentOutOfRangeException();
+                    }
+
+
+                    <!-- CurStatus = @Model.StatusDeLista.ToNome() -->
+                    <div class="js-upload-area" style="@_AreaUploadListaHideCss">
+
+
+                        <div class="card">
+                            <div class="card-header d-flex align-items-center">
+                                <h6 class="mb-0"><i class="fa-solid fa-gears me-2"></i>Criar Lista</h6>
+                                <div class="d-inline-flex ms-auto">
+                                    <webcontrol webcontrol="@Model.ProgressEspaco" class="me-3" />
+                                </div>
+                            </div>
+                            <div class="card-body">
+
+                                <div class="alert alert-danger alert-icon-start alert-dismissible fade show js-erro-lista-info" style="@_ErroUploadListaHideCss">
+                                    <span class="alert-icon bg-danger text-white">
+                                        <i class="ph-x-circle"></i>
+                                    </span>
+                                    <span class="fw-semibold">Erro Ocorrido!</span><br>Não foi possível processar a lista do arquivo informado.
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>
+
+                                <div class="js-dropzone-wrap" style="@_DropZoneHideCss">
+
+                                    <div class="alert alert-primary alert-icon-start alert-dismissible fade show">
+                                        <span class="alert-icon bg-primary text-white">
+                                            <i class="ph-info"></i>
+                                        </span>
+                                        Ainda não foi adicionada nenhuma lista de chassis para este recall.<br>
+                                        Arraste ou localize um arquivo para efetuar a carga através do quadro abaixo.<br>
+                                        Caso necessite, <a href="/assets/downloads/layout.pdf" download="Layout.pdf">efetue o download</a> das informações de layout do arquivo do Excel de lista.
+                                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                    </div>
+
+                                    <dropzone mensagem="Solte uma lista de recall" permitir-multiplos="false" id="DropZoneLista" class="mb-4" mode="IMPERATIVO" />
+                                </div>
+
+
+                                <div class="js-alerta" id="ListaStart" style="display:none;">
+                                    <div class="alert alert-warning alert-icon-start show">
+                                        <span class="alert-icon bg-warning text-white">
+                                            <i class="ph-warning-circle"></i>
+                                        </span>
+                                        <span class="fw-semibold">Atenção!</span>
+                                        <p>
+                                            O processo de criação da lista pode demorar alguns minutos.
+                                            Você pode continuar utilizando o sistema enquanto a lista é gerada.
+                                        </p>
+
+                                    </div>
+                                    <div class="text-center">
+                                        <button class="btn btn-primary" id="btnCriarLista"><i class="fa-solid fa-gears me-2"></i> Inicar a Criação</button>
+                                    </div>
+                                </div>
+
+
+                                <div class="text-center js-lista-loader-area" id="Loader" style="@_ProcessandoListaAreaHideCss">
+                                    <div class="wrap-loaderbar js-loader-bar" data-scan-status="@{
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @Html.Raw((Model.StatusDeLista == StatusDeListaDeRecall.GERANDO) ? "1" : "0")
+}">
+                                        <div class="bar">
+                                            <p>Construindo a Lista</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="js-reload-request text-center" style="display:none;">
+
+                                        <p class="m-4 mb-2">
+                                            <span class="d-block"> <i class="fa-regular fa-3x fa-triangle-person-digging"></i></span>
+                                            É necessário recarregar a página para a exibiçao dos dados da lista.
+                                        </p>
+
+                                        <button id="btnReload" class="btn btn-primary">
+                                            <i class="fa-solid fa-rotate-right me-2"></i>Recaregar
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card" style="@_AreaListaHideCss">
+                        <div class="card-header d-flex align-items-center">
+                            <h6 class="mb-0"><i class="fa-sharp fa-solid fa-car-side me-2"></i> Detalhes da Lista</h6>
+                            <div class="d-inline-flex ms-auto">
+                                <a class="text-body" data-card-action="collapse">
+                                    <i class="ph-caret-down"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="collapse show">
+
+                            <div class="card-body">
+
+                                <div id="ListaChart" style="height: 600px;"></div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="card" style="@_AreaListaHideCss">
+                        <webcontrol webcontrol="@Model.GridEstatisticas" />
+                    </div>
+                }
+            </div>
+
+            <!-- TAB LISTA -->
+        }
+        @if (Model.PermiteOperarArquivos)
+        {
+            <!-- TAB ARQUIVOS -->
+            <div class="tab-pane fade" id="TabArquivos" role="tabpanel">
+                <div class="card">
+                    <div class="card-header d-flex align-items-center">
+                        <h6 class="mb-0"><i class="fa-thin fa-puzzle-piece me-2"></i> Arquivos do Recall</h6>
+                        <div class="d-inline-flex ms-auto">
+                            <webcontrol webcontrol="@Model.ProgressEspaco" class="me-3" />
+                            <a class="text-body" data-card-action="collapse">
+                                <i class="ph-caret-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="collapse show">
+
+                        <div class="card-body @(Model.PermiteUpload ? "" : "d-none")">
+                            <dropzone id="DropZone" mode="IMPERATIVO" />
+                        </div>
+
+                        <webcontrol webcontrol="@Model.TabelaArquivos" id="tblDownloads" />
+                    </div>
+                </div>
+            </div>
+            <!-- TAB ARQUIVOS -->
+        }
+
+    </div>
+</div>

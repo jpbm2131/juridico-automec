@@ -1,0 +1,374 @@
+.c-info-snippet .info-snippet-caption {
+  margin-bottom: var(--spacer-1);
+}
+.c-contato-info .telefone {
+  border: 1px solid var(--border-color);
+  margin-right: var(--spacer-2);
+  padding: var(--spacer-2);
+  border-radius: var(--border-radius);
+}
+.c-contato-info .badge {
+  text-transform: uppercase;
+}
+.c-contato-info .badge-hist-status-4 {
+  background-color: var(--success);
+}
+.c-contato-info .badge-hist-status-2 {
+  background-color: var(--danger);
+}
+.c-contato-info .badge-hist-status-6 {
+  background-color: var(--warning);
+}
+.c-contato-info .badge-hist-status-7 {
+  background-color: var(--primary);
+}
+.conv-concluida .c-contato-info .telefone span {
+  text-decoration: line-through;
+  font-style: italic;
+  opacity: 0.5;
+}
+.conv-concluida .c-contato-info .telefone .action-button {
+  color: var(--disabled) !important;
+  pointer-events: none !important;
+}
+.conv-concluida .c-contato-info .telefone .action-buttons {
+  display: none;
+}
+.conv-concluida .c-contato-info .card-footer {
+  display: none;
+}
+.c-info-snippet .badge {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  width: 180px;
+}
+.c-info-snippet .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-info-snippet .badge-status-2 {
+  background-color: purple;
+}
+.c-info-snippet .badge-status-3 {
+  background-color: var(--danger);
+}
+.c-info-snippet .badge-status-4 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-5 {
+  background-color: darkkhaki;
+}
+.c-info-snippet .badge-status-6 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-7 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-50 {
+  background-color: var(--success);
+}
+.c-grid-historico td {
+  padding-top: var(--spacer-1);
+  padding-bottom: var(--spacer-1);
+}
+.c-grid-historico td:nth-child(1) {
+  width: 180px;
+}
+.c-grid-historico td:nth-child(2) {
+  width: 180px;
+  text-align: center;
+}
+.c-grid-historico .badge {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  width: 150px;
+}
+.c-grid-historico .badge-status-0 {
+  background-color: var(--gray-500);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-2 {
+  background-color: var(--primary);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-3 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-4 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-5 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-6 {
+  background-color: darkkhaki;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-7 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-8 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-9 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-10 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-2 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-3 {
+  background-color: #ff7f7f;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-4 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-5 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-6 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-1 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-2 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-3 {
+  background-color: #ff7f7f;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-4 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-5 {
+  background-color: goldenrod;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-6 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-7 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-8 {
+  background-color: var(--danger);
+}
+.c-grid-agendamento .badge {
+  text-transform: uppercase;
+  width: 110px;
+  font-size: 0.65rem;
+}
+.c-grid-agendamento .badge-status-0 {
+  background-color: var(--danger);
+}
+.c-grid-agendamento .badge-status-1 {
+  background-color: purple;
+}
+.c-grid-agendamento .badge-status-3 {
+  background-color: var(--danger);
+}
+.disabled {
+  pointer-events: none !important;
+}
+.riscado {
+  text-decoration: line-through;
+  font-style: italic;
+  opacity: 0.5;
+}
+.datapicker-card {
+  width: 290px;
+}
+.c-info-snippet .info-snippet-caption {
+  margin-bottom: var(--spacer-1);
+}
+.c-contato-info .telefone {
+  border: 1px solid var(--border-color);
+  margin-right: var(--spacer-2);
+  padding: var(--spacer-2);
+  border-radius: var(--border-radius);
+}
+.c-contato-info .badge {
+  text-transform: uppercase;
+}
+.c-contato-info .badge-hist-status-4 {
+  background-color: var(--success);
+}
+.c-contato-info .badge-hist-status-2 {
+  background-color: var(--danger);
+}
+.c-contato-info .badge-hist-status-6 {
+  background-color: var(--warning);
+}
+.c-contato-info .badge-hist-status-7 {
+  background-color: var(--primary);
+}
+.conv-concluida .c-contato-info .telefone span {
+  text-decoration: line-through;
+  font-style: italic;
+  opacity: 0.5;
+}
+.conv-concluida .c-contato-info .telefone .action-button {
+  color: var(--disabled) !important;
+  pointer-events: none !important;
+}
+.conv-concluida .c-contato-info .telefone .action-buttons {
+  display: none;
+}
+.conv-concluida .c-contato-info .card-footer {
+  display: none;
+}
+.c-info-snippet .badge {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  width: 180px;
+}
+.c-info-snippet .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-info-snippet .badge-status-2 {
+  background-color: purple;
+}
+.c-info-snippet .badge-status-3 {
+  background-color: var(--danger);
+}
+.c-info-snippet .badge-status-4 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-5 {
+  background-color: darkkhaki;
+}
+.c-info-snippet .badge-status-6 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-7 {
+  background-color: var(--success);
+}
+.c-info-snippet .badge-status-50 {
+  background-color: var(--success);
+}
+.c-grid-historico td {
+  padding-top: var(--spacer-1);
+  padding-bottom: var(--spacer-1);
+}
+.c-grid-historico td:nth-child(1) {
+  width: 180px;
+}
+.c-grid-historico td:nth-child(2) {
+  width: 180px;
+  text-align: center;
+}
+.c-grid-historico .badge {
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  width: 180px;
+}
+.c-grid-historico .badge-status-0 {
+  background-color: var(--gray-500);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-2 {
+  background-color: var(--primary);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-3 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-4 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-5 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-6 {
+  background-color: darkkhaki;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-7 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-8 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-9 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeveiculo .badge-status-10 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-1 {
+  background-color: var(--warning);
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-2 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-3 {
+  background-color: #ff7f7f;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-4 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-5 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-6 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdeproprietario .badge-status-7 {
+  background-color: dimgray;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-1 {
+  background-color: var(--success);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-2 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-3 {
+  background-color: #ff7f7f;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-4 {
+  background-color: purple;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-5 {
+  background-color: goldenrod;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-6 {
+  background-color: cornflowerblue;
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-7 {
+  background-color: var(--danger);
+}
+.c-grid-historico.logs-statusdetelefonedeproprietario .badge-status-8 {
+  background-color: var(--danger);
+}
+.c-grid-agendamento .badge {
+  text-transform: uppercase;
+  width: 110px;
+  font-size: 0.65rem;
+}
+.c-grid-agendamento .badge-status-0 {
+  background-color: var(--danger);
+}
+.c-grid-agendamento .badge-status-1 {
+  background-color: purple;
+}
+.c-grid-agendamento .badge-status-2 {
+  background-color: var(--success);
+}
+.c-grid-agendamento td:last-child {
+  justify-content: flex-end;
+}
+.disabled {
+  pointer-events: none !important;
+}
+.riscado {
+  text-decoration: line-through;
+  font-style: italic;
+  opacity: 0.5;
+}
+.datapicker-card {
+  width: 290px;
+}

@@ -1,0 +1,76 @@
+html body .iziToast-wrapper .izi-confirm {
+  padding: 8px 45px 9px 0;
+  background: #fff;
+  border-color: #fff;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+html body .iziToast-wrapper .izi-confirm .confirm-alert {
+  margin-top: var(--spacer-2);
+  margin-bottom: 0;
+  color: var(--gray-800);
+}
+html body .iziToast-wrapper .izi-confirm .confirm-alert h6 {
+  margin-bottom: var(--spacer-2);
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body {
+  display: flex;
+  flex-direction: column;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-texts {
+  float: none;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-texts .iziToast-title {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--dark);
+  float: none;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-texts .iziToast-message {
+  float: none;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-inputs {
+  float: none;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons {
+  float: none;
+  margin: 7px;
+  margin-left: 0;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons button {
+  min-width: 100px;
+  margin-right: 10px;
+  height: 24px;
+  line-height: 1em;
+  color: var(--white);
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons button:hover {
+  opacity: 0.8;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons button.btn-danger {
+  background-color: var(--danger);
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons button.btn-success {
+  background-color: var(--success);
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-buttons button:last-child {
+  margin-right: 7px;
+}
+html body .iziToast-wrapper .izi-confirm .iziToast-body .iziToast-icon {
+  top: 32px;
+  color: #000;
+  font-size: 2.5rem;
+}
+html body .iziToast-rtl .iziToast-body .iziToast-buttons,
+html body .iziToast-rtl .iziToast-body .iziToast-inputs,
+html body .iziToast-rtl .iziToast-body .iziToast-texts,
+html body .iziToast-rtl .iziToast-body .iziToast-title,
+html body .iziToast-rtl .iziToast-body .iziToast-message {
+  text-align: right;
+}
+html body .iziToast-rtl .iziToast-body .iziToast-icon {
+  left: auto;
+  right: 0;
+}

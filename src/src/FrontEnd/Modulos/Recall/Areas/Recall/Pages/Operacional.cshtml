@@ -1,0 +1,54 @@
+﻿@page
+@model Pnukee.ERP.Web.Modulos.Recall.Areas.Recall.Pages.OperacionalModel
+@{
+    Layout = "/pages/Shared/_Layout.cshtml";
+}
+@section scripts{
+    <!-- CSS Pagina-->
+    <bundle name="Recall/Operacional Css" />
+    <bundle name="Recall/Operacional JS" />
+}
+@section PageHeader{
+    <WebControlTagHelper webcontrol="@Model.Html.Header"></WebControlTagHelper>
+}
+@section PageFooter{
+
+}
+<!-- SUBSTITUIR EM GRID -->
+<div class="card">
+    <div class="card-header d-flex align-items-center py-0">
+        <h6 class="mb-0 py-3">Recalls Ativos</h6>
+    </div>
+    <div class="table-responsible">
+        <table class="table table-striped table-hover">
+            <thead>
+            <tr>
+                <th>Recall</th>
+                <th>Tipo</th>
+                <th>Responsável</th>
+                <th>Unidades</th>
+                <th>Conversão</th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr data-registro-id="1" class="js-grid-row">
+                <td>Isolador Acústico do Carpete – Instalação de proteção</td>
+                <td>
+                    <span class="badge bg-danger badge-mini">SEGURANÇA</span>
+                </td>
+                <td>Camila Souza</td>
+                <td>1234</td>
+                <td>342 <code>27.71%</code></td>
+                <td>
+                    <a href="#">
+                        <span>
+                            <i class="fa-solid fa-play"></i>
+                        </span>
+                    </a>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

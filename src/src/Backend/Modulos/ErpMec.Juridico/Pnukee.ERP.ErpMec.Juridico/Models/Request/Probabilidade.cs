@@ -1,0 +1,37 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Pnukee.ERP.ErpMec.Juridico.Models.Request
+{
+    /// <summary>
+    /// Parâmetro de entrada para probabilidade
+    /// </summary>
+    public class Probabilidade
+    {
+        [Required(ErrorMessage = "Parâmetro requerido: {0}")]
+        public string Nome { get; set; }
+
+        /// <example>#ff0000</example>
+        [Required(ErrorMessage = "Parâmetro requerido: {0}")]
+        [RegularExpression(@"(?i)^#[0-9A-f]{6}$", ErrorMessage = "O parâmetro {0} deve ter um formato de cor rgb em hexadecimal Ex. #ff0000")]
+        public string TagBgColor { get; set; }
+
+        /// <example>#ffffff</example>
+        [Required(ErrorMessage = "Parâmetro requerido: {0}")]
+        [RegularExpression(@"(?i)^#[0-9A-f]{6}$", ErrorMessage = "O parâmetro {0} deve ter um formato de cor rgb em hexadecimal Ex. #ff0000")]
+        public string TagFgColor { get; set; }
+
+        public DTOs.Probabilidade ToDTO(int ClienteID, int RegistroID)
+        {
+
+            return new DTOs.Probabilidade()
+            {
+                ClienteID = ClienteID,
+                Nome = this.Nome,
+                RegistroID = RegistroID,
+                TagBgColor = this.TagBgColor,
+                TagFgColor = this.TagFgColor
+            };
+        }
+
+    }
+}

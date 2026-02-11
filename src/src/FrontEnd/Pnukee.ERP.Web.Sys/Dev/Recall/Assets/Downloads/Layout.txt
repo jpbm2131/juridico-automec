@@ -1,0 +1,23 @@
+DOCUMENTO 	CPF/CNPJ
+NOME 		Nome do Possível Proprietário					X
+CHASSI		Número do Chassi						X
+PLACA		Número da Placa							X
+UF		UF do Proprietário
+MARCA/MODELO	Marca e Modelo do Automóvel					X
+ENDEREÇO	Endereço do proprietário
+BAIRRO		Bairro do Proprietário
+CEP		CEP do Proprietário
+CIDADE	 	Cidade do Proprietário
+DDD 1		DDD do primeiro telefone do proprietário			X
+TELEFONE 1	Numero do primeiro telefone do possível proprietário		X
+DDD 2		DDD do segundo telefone do proprietário
+TELEFONE 2	Numero do segundo telefone do possível proprietário
+DDD 3		DDD do terceiro telefone do proprietário
+TELEFONE 3	Numero do terceiro telefone do possível proprietário
+EMAIL 1		Primeiro Email do proprietário 
+EMAIL 2		Segundo Email do proprietário 
+EMAIL 3		Terceiro Email do proprietário 
+
+Observações.
+Os campos com X são obrigatórios.
+Campos não demarcados com X não são obrigatórios, porém, devem constar na planilha do Excel.

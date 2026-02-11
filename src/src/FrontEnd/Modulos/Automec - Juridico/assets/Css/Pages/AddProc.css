@@ -1,0 +1,319 @@
+.natureza-juridica .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.natureza-juridica .modal-wrap > .card-footer {
+  padding: 0;
+}
+.natureza-juridica .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.natureza-juridica .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.natureza-juridica .nj-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.natureza-juridica .nj-empty i {
+  font-size: 3rem;
+}
+.natureza-juridica table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.natureza-juridica table td.td-actions {
+  width: 145px;
+}
+.natureza-juridica table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.natureza-juridica .card-footer table .td-actions {
+  text-align: right;
+}
+.natureza-juridica .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.natureza-juridica .td-natureza:has(input) {
+  padding-right: 0;
+}
+.modal-unidades .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.modal-unidades .modal-wrap > .card-footer {
+  padding: 0;
+}
+.modal-unidades .data-wrap {
+  min-height: 418px;
+  max-height: 418px;
+  overflow-x: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.modal-unidades .data-wrap .unidades-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.modal-unidades .data-wrap .unidades-empty i {
+  font-size: 3rem;
+}
+.modal-unidades .data-wrap table {
+  display: none;
+}
+.modal-unidades .data-wrap:has(tr) {
+  justify-content: flex-start;
+}
+.modal-unidades .data-wrap:has(tr) table {
+  display: table;
+}
+.modal-unidades .data-wrap:has(tr) .unidades-empty {
+  display: none;
+}
+.modal-unidades .loading table {
+  display: none;
+}
+.modal-unidades .loading .unidades-empty {
+  display: none;
+}
+.modal-unidades .card-footer .form-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: var(--spacer-2);
+}
+.modal-unidades .card-footer .form-wrapper .row {
+  flex: 1;
+  padding-right: var(--spacer-2);
+  align-items: center;
+}
+.modal-unidades .card-footer .form-wrapper button {
+  width: 140px;
+}
+.modal-unidades .td-nome:has(input) {
+  padding-right: 0;
+}
+.modal-unidades td.td-actions {
+  width: 105px;
+  padding-left: 0;
+}
+.c-partes .partes-container td.td-polo {
+  width: 125px;
+  text-align: center;
+  padding-right: 0;
+}
+.c-partes .partes-container td.td-actions {
+  width: 105px;
+  padding-left: 0;
+}
+.c-partes .partes-container:has(tr) .container-empty {
+  display: none;
+}
+.c-partes .partes-container:has(tr) .table {
+  display: table;
+}
+.c-partes .partes-container .table {
+  display: none;
+}
+.c-pedidos .pedidos-container td.td-actions {
+  width: 105px;
+  padding-left: 0;
+}
+.c-pedidos .pedidos-container:has(tr) .container-empty {
+  display: none;
+}
+.c-pedidos .pedidos-container:has(tr) .table {
+  display: table;
+}
+.c-pedidos .pedidos-container .table {
+  display: none;
+}
+.probabilidade .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.probabilidade .modal-wrap > .card-footer {
+  padding: 0;
+}
+.probabilidade .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.probabilidade .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.probabilidade .prob-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.probabilidade .prob-empty i {
+  font-size: 3rem;
+}
+.probabilidade table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.probabilidade table td.td-actions {
+  width: 145px;
+}
+.probabilidade table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.probabilidade .card-footer table .td-actions {
+  text-align: right;
+}
+.probabilidade .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.probabilidade .td-probabilidade:has(input) {
+  padding-right: 0;
+}
+.status .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.status .modal-wrap > .card-footer {
+  padding: 0;
+}
+.status .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.status .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.status .status-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.status .status-empty i {
+  font-size: 3rem;
+}
+.status table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.status table td.td-actions {
+  width: 145px;
+}
+.status table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.status .card-footer table .td-actions {
+  text-align: right;
+}
+.status .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.status .td-status:has(input) {
+  padding-right: 0;
+}
+.tipo .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.tipo .modal-wrap > .card-footer {
+  padding: 0;
+}
+.tipo .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.tipo .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.tipo .tipo-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.tipo .tipo-empty i {
+  font-size: 3rem;
+}
+.tipo table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.tipo table td.td-actions {
+  width: 145px;
+}
+.tipo table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.tipo .card-footer table .td-actions {
+  text-align: right;
+}
+.tipo .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.tipo .td-tipos:has(input) {
+  padding-right: 0;
+}
+.resultado .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.resultado .modal-wrap > .card-footer {
+  padding: 0;
+}
+.resultado .data-wrap {
+  display: flex;
+  height: 425px;
+  overflow-y: scroll;
+}
+.resultado .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.resultado .resultado-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.resultado .resultado-empty i {
+  font-size: 3rem;
+}
+.resultado table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.resultado table td.td-actions {
+  width: 145px;
+}
+.resultado table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.resultado .card-footer table .td-actions {
+  text-align: right;
+}
+.resultado .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.resultado .td-resultado:has(input) {
+  padding-right: 0;
+}
+.container-empty {
+  padding: var(--spacer);
+  text-align: center;
+  color: red;
+  font-size: 1.2rem;
+}

@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Pnukee.Framework.Net" Version="1.1.8" />
+        <PackageReference Include="Serilog" Version="4.0.1" />
+        <PackageReference Include="StackExchange.Redis.Extensions.Core" Version="9.1.0" />
+        <PackageReference Include="StackExchange.Redis.Extensions.Newtonsoft" Version="9.1.0" />
+        <ProjectReference Include="..\..\Shared\Pnukee.ERP.Interfaces\Pnukee.ERP.Interfaces.csproj" />
+        <Using Include="Pnukee.Framework.Net" />
+    </ItemGroup>
+
+
+</Project>

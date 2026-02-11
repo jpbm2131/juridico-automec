@@ -1,0 +1,12 @@
+﻿recall-operador,Operador de Recall,Informação estabelecendo que um operador faz parte do módulo recall,1,Recall,1
+recall-cadastrar-recall,Cadastrar recall,Permite ou restringe o cadastro de novos recalls,1,Recall,0
+recall-editar-recall,Editar recall,Permite ou restringe a edição do cadastro de recalls,1,Recall,0
+recall-listar-recalls,Listar recalls,Permite ou restringe a listagem detalhada de recalls,1,Recall,0
+recall-stats-view,Visualizar painel de dados,Permite ou restringe o acesso o painel de dados do recall,1,Recall,0
+recall-permite-upload,Upload de Arquivo,Permite ou restringe adicionar arquivos a um recall,1,Recall,0
+recall-excluir-arquivos,Excluir de Arquivo,Permite ou restringe a exclusão de arquivos,1,Recall,0
+recall-lista-mgr,Manipular lista de Chassi,Permite ou restringe a manipulação de lista de chassi,1,Recall,0
+recall-operar,Operar convocação,Permite ou restringe a operação de convocação de recall,1,Recall,0
+recall-mgr-operadores,Gerenciar operadores,Permite ou restringe o gerenciamento de operadores,1,Recall,0
+recall-baixar-arquivos,Baixar arquivos de recall,Permite ou restringe a obtenção de arquivos do recall,1,Recall,0
+recall_consultar_billings,Acesso Financeiro,Permite ou restringe o acesso a informações financeiras ou de pagamentos,1,Recall,0

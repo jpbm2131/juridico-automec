@@ -1,0 +1,51 @@
+.c-grid-trans{
+	td{
+		&:first-child{
+			width: 150px;
+		}
+		&:last-child{
+			background-color: var(--gray-200);
+			width: 180px;
+		}
+		&.td-valor{
+			width: 180px;
+		}
+		&.td-tipo{
+			width: 30px;
+			text-align: center;
+		}
+	}
+
+	.tr-d{
+		.td-tipo{
+			color:var(--danger);
+		}
+	}
+	.tr-c{
+		&:not(:first-child){
+			td{
+				background-color: rgba(0,0,255,.1)
+			}
+		}
+		.td-tipo{
+			color:var(--link-color);
+		}
+	}
+	.td-saldo{
+		font-weight: 600;
+		&.saldo-n{
+			color: var(--danger);
+		}
+		&.saldo-p{
+			color: var(--link-color);
+		}
+	}
+	.link-info{
+		text-decoration: none;
+		color: var(--body-color) !important;
+		&:hover{
+			color: var(--link-color) !important;
+			text-decoration: underline;
+		}
+	}
+}

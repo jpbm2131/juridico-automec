@@ -1,0 +1,43 @@
+.probabilidade .modal-wrap {
+  border: none;
+  box-shadow: none;
+}
+.probabilidade .modal-wrap > .card-footer {
+  padding: 0;
+}
+.probabilidade .data-wrap {
+  min-height: 400px;
+  display: flex;
+}
+.probabilidade .data-wrap.centralize {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.probabilidade .prob-empty {
+  text-align: center;
+  color: var(--gray-500);
+}
+.probabilidade .prob-empty i {
+  font-size: 3rem;
+}
+.probabilidade table td.td-cor {
+  width: 60px;
+  padding-right: 0;
+}
+.probabilidade table td.td-actions {
+  width: 145px;
+}
+.probabilidade table td.td-actions:not(:has(button)) i {
+  font-size: 1rem;
+  padding: 7px;
+}
+.probabilidade .card-footer table .td-actions {
+  text-align: right;
+}
+.probabilidade .card-footer table td:has(.form-control) {
+  padding-right: 0;
+}
+.probabilidade .td-probabilidade:has(input) {
+  padding-right: 0;
+}

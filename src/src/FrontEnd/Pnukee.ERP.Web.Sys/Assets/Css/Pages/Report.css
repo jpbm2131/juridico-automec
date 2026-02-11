@@ -1,0 +1,25 @@
+html,
+body {
+  font-size: 0.74em;
+  background-color: transparent;
+  overflow: auto;
+  height: auto;
+}
+table.table-sm {
+  --table-cell-padding-y: 0.25rem;
+  --table-cell-padding-x: 0.5rem;
+}
+table th {
+  background-color: var(--primary) !important;
+  color: var(--white);
+  font-variant: small-caps;
+  padding: calc(var(--spacer-1) / 2) var(--table-cell-padding-x) !important;
+}
+section {
+  margin-top: 1.5rem;
+}
+section > h2 {
+  font-variant: small-caps;
+  font-size: 1rem;
+  margin-bottom: 0;
+}

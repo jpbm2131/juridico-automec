@@ -1,0 +1,165 @@
+﻿@*
+    Layout Básico base do ERP
+    => Herdada de _LayoutSimple.cshtml
+*@
+@{
+    Layout = "/pages/Shared/_Html.cshtml";
+}
+@section scripts{
+    @await RenderSectionAsync("Scripts", required: false)
+}
+<!--Audios-->
+<audio class="d-none" id="SoundNewChat">
+    <source src="@Model.MapAsset("/assets/sounds/chat_monitor_in.mp3")" type="audio/mpeg">
+</audio>
+<audio class="d-none" id="SoundNewAct">
+    <source src="@Model.MapAsset("/assets/sounds/act_monitor_in.mp3")" type="audio/mpeg">
+</audio>
+<!--Audios-->
+<!-- Main navbar -->
+<div class="js-navbar-main navbar-main navbar navbar-dark navbar-expand-lg navbar-static border-bottom border-bottom-white border-opacity-10">
+    <div class="container-fluid">
+        <div class="d-flex d-lg-none">
+            <button type="button" class="navbar-toggler sidebar-mobile-main-toggle rounded">
+                <i class="ph-list"></i>
+            </button>
+        </div>
+
+        <div class="navbar-brand flex-1 flex-lg-0 d-none d-sm-flex">
+            <a href="/" class="d-inline-flex align-items-center">
+                <img src="/assets/images/logo-w.svg" class="d-none d-sm-inline-block h-32px" alt="">
+            </a>
+        </div>
+
+        <div class="d-lg-none">
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-mobile" aria-expanded="false">
+                <i class="ph-squares-four"></i>
+            </button>
+        </div>
+        @*
+        <div class="navbar-collapse order-2 order-lg-1 collapse" id="navbar-mobile" style="">
+        <ul class="navbar-nav mt-2 mt-lg-0">
+        <li class="nav-item">
+        <a href="#" class="navbar-nav-link rounded">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+        <a href="#" class="navbar-nav-link rounded dropdown-toggle" data-bs-toggle="dropdown">Dropdown</a>
+        <div class="dropdown-menu">
+        <a href="#" class="dropdown-item">Action</a>
+        <a href="#" class="dropdown-item">Another action</a>
+        <a href="#" class="dropdown-item">Something else here</a>
+        <a href="#" class="dropdown-item">One more line</a>
+        </div>
+        </li>
+        </ul>
+        </div>*@
+
+        @*<searchcontrol></searchcontrol>*@
+
+        <ul class="nav gap-sm-2 order-1 order-lg-2">
+
+
+            @*            <WebControl webcontrol="@Model.Html.ActivityNoty" />
+            <WebControl webcontrol="@Model.Html.ChatNotify" />
+
+            <li class="nav-item" id="SuporteIcon">
+            <a aria-expanded="false" class="navbar-nav-link navbar-nav-link-icon rounded js-suporte-mon-icon" href="/suporte/">
+            <i class="ph-bug opacity-75"></i>
+            </a>
+            </li>*@
+
+            <li class="nav-item nav-item-dropdown-lg dropdown">
+                @Html.Raw(Model.Html.UserInfoMenu)
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- /main navbar -->
+<!-- Page content -->
+<div class="page-content">
+
+
+    <!-- Main Sidebar -->
+    <div class="js-main-sidebar sidebar sidebar-dark sidebar-main sidebar-expand-lg">
+
+        <!-- Sidebar content -->
+        <div class="sidebar-content">
+
+            <!-- Sidebar header -->
+            <div class="sidebar-section">
+                <div class="sidebar-section-body d-flex justify-content-center">
+                    <h5 class="sidebar-resize-hide flex-grow-1 my-auto">Sistema</h5>
+
+                    <div>
+                        <button type="button" class="btn btn-flat-white btn-icon btn-sm rounded-pill border-transparent sidebar-control sidebar-main-resize d-none d-lg-inline-flex">
+                            <i class="ph-arrows-left-right"></i>
+                        </button>
+
+                        <button type="button" class="btn btn-flat-white btn-icon btn-sm rounded-pill border-transparent sidebar-mobile-main-toggle d-lg-none">
+                            <i class="ph-x"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- /sidebar header -->
+            <!-- Main menu -->
+            <div class="sidebar-section" id="MenuPrincipal">
+                <mainmenu sessao="@Model.Sessao" menu-items="@Model.Html.MenuItens"></mainmenu>
+            </div>
+            <!-- /main menu -->
+
+        </div>
+        <!-- /sidebar content -->
+
+    </div>
+    <!-- Main Sidebar -->
+    <!-- Secondary sidebar -->
+    @await RenderSectionAsync("LSideBar", false)
+    <!-- /secondary sidebar -->
+    <!-- Main content -->
+    <div class="content-wrapper">
+
+        <!-- Inner content -->
+        <div class="content-inner">
+
+            <!-- Page header -->
+            <div class="page-header page-header-light">
+                @await RenderSectionAsync("PageHeader")
+            </div>
+            <!-- /page header -->
+            <!-- Content area -->
+            <div class="content">
+
+                @RenderBody()
+
+            </div>
+            <!-- /content area -->
+            <!-- Footer -->
+            <div class="navbar navbar-expand-lg navbar-light border-bottom-0 border-top" style="display:none">
+                @await RenderSectionAsync("PageFooter")
+                <div class="text-center d-lg-none w-100">
+                    <button type="button" class="navbar-toggler dropdown-toggle" data-toggle="collapse" data-target="#navbar-footer">
+                        <i class="icon-unfold mr-2"></i>
+                        Footer
+                    </button>
+                </div>
+
+                <div class="navbar-collapse collapse" id="navbar-footer">
+                    <span class="navbar-text">
+                        &copy; 2023.
+                        <a href="https://pnukee.com">Pnukee Web Services Ltda</a> - Licenciamente Exclusivo para <a href="https://jmmaster.com.br">JM Master</a>.
+                    </span>
+
+                </div>
+            </div>
+            <!-- /footer -->
+
+        </div>
+        <!-- /inner content -->
+
+    </div>
+    <!-- /main content -->
+    @await RenderSectionAsync("RSideBar", false)
+
+</div>
+<!-- /page content -->

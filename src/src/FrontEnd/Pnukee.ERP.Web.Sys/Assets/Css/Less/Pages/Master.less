@@ -1,0 +1,115 @@
+@import "..\\Overrides\\IziToast";
+@import "..\\Overrides\\IziConfirm";
+@import "..\\Overrides\\Bootstrap";
+@import "..\\Overrides\\CKEditor5";
+@import "..\\Controles\\Action-Buttons";
+
+.erro-area{
+
+	text-align: center;
+	color: var(--danger);
+	font-size: 1.25rem;
+	i{
+		font-size: 3rem;
+	}
+}
+
+.ph-caret-down{
+	caret-color: transparent;
+}
+#MenuPrincipal{
+
+	.nav-item{
+		&.nav-item-selected{
+			.nav-link{
+				background-color: var(--secondary) !important;	
+			}
+		}	
+
+		.nav-link{
+			i{
+				font-size: 16px;
+				margin-right: 0.75rem;
+				&.fa-thin,&.fa-light{
+					font-size: 14px;
+				}
+			}
+		}
+	}
+
+	.nav-group-sub{
+		--nav-link-padding-y: 0.125rem;	
+		li{
+			&:first-child{
+				&.nav-item-divider{
+					padding-top: var(--nav-sidebar-padding-y);
+					margin: 0;
+					display: block;
+					background-color: transparent;
+				}
+			}
+		}
+	}
+}
+
+.switchery-container{
+	display: flex;
+	align-items: center;
+}
+.u-link{
+	cursor: pointer;
+}
+///************************* 
+/// LINKS
+///************************
+.discreto{
+	--text-opacity: 1;
+	color: rgba(var(--body-color-rgb),.75)!important;
+	&:hover{
+		color: var(--danger)!important;
+	}
+}
+
+#ChatMonitorIcon{
+	position:relative;
+	.chat-win-noty{
+		left: -350px;
+	}	
+}
+.grid-empty-row, .empty-grid-wrap{
+	color: var(--danger);
+	font-size: 1.25rem;
+	margin: var(--spacer-2);
+	i{
+		font-size: 2.5rem;
+	}
+}
+.empty-grid-wrap{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+///************************* 
+/// Painel / Separadores
+///************************
+.pnl{
+	padding: 10px;
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius);
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+}
+
+.bg-grey, .bg-gray{
+	background-color: var(--gray-200);
+}
+
+.separador{
+	margin: 0 var(--spacer-2);
+	width: var(--border-width);
+	background-color: var(--border-color);
+	min-height: 1px;
+	flex: 0;
+	flex-basis: var(--border-width);
+}

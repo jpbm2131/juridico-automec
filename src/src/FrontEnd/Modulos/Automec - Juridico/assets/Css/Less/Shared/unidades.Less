@@ -1,0 +1,87 @@
+.modal-unidades{
+	
+	.modal-wrap{
+		border: none;
+		box-shadow: none;
+
+		&>.card-footer{
+			padding: 0;
+		}
+	}
+
+	.data-wrap{
+		min-height: 418px;
+		max-height: 418px;
+		overflow-x: auto;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-direction: column;
+
+		.unidades-empty{
+			text-align: center;
+			color: var(--gray-500);
+
+
+			i{
+				font-size: 3rem;
+			}
+		}
+		table{
+			display: none;
+		}
+
+
+		&:has(tr){
+			
+			justify-content: flex-start;
+
+			table{
+				display: table;
+			}
+			.unidades-empty{
+				display: none;
+			}
+		}
+		
+	}
+
+	.loading{
+		table{
+			display: none;
+		}
+		.unidades-empty{
+			display: none;	
+		}
+	}
+
+	.card-footer{
+		.form-wrapper{
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin: var(--spacer-2);
+			.row{
+				flex: 1;
+				padding-right: var(--spacer-2);
+				align-items: center;
+			}
+
+			button{
+				width: 140px;
+			}
+		}
+	}
+
+	.td-nome{
+		&:has(input){
+			padding-right: 0;
+		}
+	}
+	td{
+		&.td-actions{
+			width: 105px;
+			padding-left: 0;
+		}
+	}
+}

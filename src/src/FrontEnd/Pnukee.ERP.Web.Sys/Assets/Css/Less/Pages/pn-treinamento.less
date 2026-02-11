@@ -1,0 +1,57 @@
+.stopword-menu{
+	display: none;
+	list-style: none;
+	box-shadow: 0px 0px 4px rgba(0,0,0,.5);
+	border: solid 1px var(--cor-bordas);
+	border-radius: 0.1875rem;
+	position: absolute;
+	background: #fff;
+	z-index: 100;
+	padding: 10px;
+	cursor: pointer;
+	&:hover{
+		background-color: var(--light);
+	};
+}
+.exluir-sentenca{
+	cursor: pointer;
+}
+.sentenca-teste-icon{
+	cursor: pointer;
+}
+.st-item{
+	padding: 0 5px;
+	border: 1px solid var(--light);
+	border-radius: 7px;
+	display: inline-block;
+	margin-right: 5px;
+	margin-bottom: 5px;
+	cursor: pointer;
+	&:hover{
+		border-color: red;
+		background-color: var(--light);
+		&:after{
+			color: red;
+		}
+	}
+	&:after{
+		content: '\e995';
+		font-family: icomoon !important;
+		speak: none;
+		font-style: normal;
+		font-weight: 400;
+		font-variant: normal;
+		text-transform: none;
+		line-height: 1;
+		min-width: 1em;
+		display: inline-block;
+		text-align: center;
+		font-size: 0.75rem;
+		vertical-align: middle;
+		position: relative;
+		top: -1px;
+		color: var(--light);
+		margin-left: 5px;
+
+	}
+}

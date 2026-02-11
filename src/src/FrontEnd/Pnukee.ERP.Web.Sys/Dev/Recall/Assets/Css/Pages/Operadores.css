@@ -1,0 +1,78 @@
+.card-permissoes,
+.card-operadores {
+  min-width: 350px;
+}
+.card-permissoes .card-header h6,
+.card-operadores .card-header h6 {
+  padding: calc(var(--card-spacer-y) + -0.3em) 0;
+}
+.card-permissoes .card-header button,
+.card-operadores .card-header button {
+  padding: 3px;
+}
+.card-permissoes table tbody tr td:last-child,
+.card-operadores table tbody tr td:last-child {
+  width: 65px;
+  text-align: right;
+}
+.modal-novo-perfil .iziModal-content {
+  padding: var(--spacer-2);
+}
+#GridPerfis .selected {
+  background-color: var(--gray-200);
+}
+.c-lic {
+  background-color: var(--gray-100);
+  padding-bottom: var(--spacer-2);
+}
+.c-lic #pbLics > div {
+  white-space: nowrap;
+}
+.th-search th {
+  padding: 0;
+}
+.th-search th > input {
+  border-radius: 0;
+  border-right: none;
+  border-left: none;
+  border-bottom: none;
+}
+#TabOperadores .c-permissoes {
+  padding-left: 0;
+}
+#TabOperadores .c-permissoes li {
+  padding-left: var(--spacer-2);
+}
+#TabOperadores .c-permissoes li .perm-switch {
+  min-width: 250px;
+}
+.tbl-perm-header {
+  align-items: center;
+  justify-content: space-between;
+}
+#GridOperadores .table {
+  --table-cell-padding-mini: calc(var(--table-cell-padding-y) / 2);
+}
+#GridOperadores td {
+  padding-top: var(--table-cell-padding-mini);
+  padding-bottom: var(--table-cell-padding-mini);
+}
+#GridOperadores .selected {
+  pointer-events: none;
+}
+#GridOperadores .selected td {
+  background-color: var(--primary);
+  color: var(--white);
+}
+.dropdown-item,
+.dropdown-toggle {
+  cursor: pointer;
+}
+.disabled {
+  pointer-events: none;
+}
+.disabled-novo {
+  color: var(--dropdown-link-disabled-color);
+  pointer-events: none;
+  background-color: transparent;
+}
